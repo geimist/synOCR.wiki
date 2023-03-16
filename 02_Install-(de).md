@@ -1,15 +1,15 @@
 auto translate: 
-[Čeština](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=cs&_x_tr_hl=en) | 
-[中文简体](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=zh-CN&_x_tr_hl=en) |
-[English](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en) | 
-[Español](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=es&_x_tr_hl=en) | 
-[Français](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=fr&_x_tr_hl=en) | 
-[Italiano](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=it&_x_tr_hl=en) | 
-[한국어](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=ko&_x_tr_hl=en) | 
-[Nederlands](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=nl&_x_tr_hl=en) | 
-[Polski](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=pl&_x_tr_hl=en) | 
-[Русский](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=ru&_x_tr_hl=en)   
-
+[![de](https://flagcdn.com/w20/de.png)](https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![cz](https://flagcdn.com/w20/cz.png)](http://translate.google.com/translate?js=n&sl=auto&tl=cs&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![zh](https://flagcdn.com/w20/cn.png)](http://translate.google.com/translate?js=n&sl=auto&tl=zh-CN&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![en](https://flagcdn.com/w20/us.png)](http://translate.google.com/translate?js=n&sl=auto&tl=en&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![sp](https://flagcdn.com/w20/es.png)](http://translate.google.com/translate?js=n&sl=auto&tl=es&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![fr](https://flagcdn.com/w20/fr.png)](http://translate.google.com/translate?js=n&sl=auto&tl=fr&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![it](https://flagcdn.com/w20/it.png)](http://translate.google.com/translate?js=n&sl=auto&tl=it&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![kor](https://flagcdn.com/w20/kr.png)](http://translate.google.com/translate?js=n&sl=auto&tl=kor&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![nl](https://flagcdn.com/w20/nl.png)](http://translate.google.com/translate?js=n&sl=auto&tl=nl&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![pl](https://flagcdn.com/w20/pl.png)](http://translate.google.com/translate?js=n&sl=auto&tl=pl&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
+[![ru](https://flagcdn.com/w20/ru.png)](http://translate.google.com/translate?js=n&sl=auto&tl=ru&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
 
 -----
 ## Schnellstart
