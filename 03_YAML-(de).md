@@ -11,7 +11,6 @@ auto translate:
 [![pl](https://flagcdn.com/w20/pl.png)](http://translate.google.com/translate?js=n&sl=auto&tl=pl&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 [![ru](https://flagcdn.com/w20/ru.png)](http://translate.google.com/translate?js=n&sl=auto&tl=ru&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 
-
 # synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke
 
 ## Vorwort
@@ -1035,3 +1034,4 @@ Abschließend möchten wir Euch folgende Seiten zum Testen Eurer RegEx empfehlen
 https://regex101.com/ <br>
 https://regexr.com/ <br>
 https://www.regextester.com/ <br>
+
