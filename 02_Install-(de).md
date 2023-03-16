@@ -1,17 +1,15 @@
 auto translate: 
-[Čeština](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=cs&_x_tr_hl=en) | 
-[中文简体](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=zh-CN&_x_tr_hl=en) |
-[English](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en) | 
-[Español](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=es&_x_tr_hl=en) | 
-[Français](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=fr&_x_tr_hl=en) | 
-[Italiano](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=it&_x_tr_hl=en) | 
-[한국어](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=ko&_x_tr_hl=en) | 
-[Nederlands](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=nl&_x_tr_hl=en) | 
-[Polski](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=pl&_x_tr_hl=en) | 
-[Русский](https://git-geimist-eu.translate.goog/geimist/synOCR/wiki/02_Install_de?_x_tr_sl=de&_x_tr_tl=ru&_x_tr_hl=en)   
+[Čeština](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=cs&_x_tr_hl=en) | 
+[中文简体](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=zh-CN&_x_tr_hl=en) |
+[English](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en) | 
+[Español](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=es&_x_tr_hl=en) | 
+[Français](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=fr&_x_tr_hl=en) | 
+[Italiano](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=it&_x_tr_hl=en) | 
+[한국어](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=ko&_x_tr_hl=en) | 
+[Nederlands](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=nl&_x_tr_hl=en) | 
+[Polski](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=pl&_x_tr_hl=en) | 
+[Русский](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=ru&_x_tr_hl=en)   
 <hr>
-   
-# [HOME](https://git.geimist.eu/geimist/synOCR/wiki/01_Home) | *<ins>[INSTALLATION](https://git.geimist.eu/geimist/synOCR/wiki/02_Install_de)</ins>* | [YAML-Regeln](https://git.geimist.eu/geimist/synOCR/wiki/03_YAML_de) | [FAQ](https://git.geimist.eu/geimist/synOCR/wiki/04_FAQ_de)
 
 
 -----
