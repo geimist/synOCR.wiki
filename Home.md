@@ -1,1 +1,0 @@
-# The wiki you can find [HERE](https://git.geimist.eu/geimist/synOCR/wiki/)
