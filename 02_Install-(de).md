@@ -29,11 +29,9 @@ auto translate:
 
 Es gibt zwei Möglichkeiten, synOCR zu laden.   
 A: von der [Entwicklerseite](https://geimist.eu/synOCR/)    
-B: über den [Community Package Hub](https://www.cphub.net/?p=synocr) (derzeit nicht erreichbar / currently down)   
+~~B: über den [Community Package Hub](https://www.cphub.net/?p=synocr)~~ (derzeit nicht erreichbar / currently down)   
 
-Idealerweise sollte das Community Package Hub in das Paketzentrum eingebunden werden. So ist sichergestellt, dass man immer über die aktuellest Version informiert wird.    
-
-Mehr dazu [HIER](https://www.cphub.net/?id=5#tutorial)    
+~~Idealerweise sollte das Community Package Hub in das Paketzentrum eingebunden werden. So ist sichergestellt, dass man immer über die aktuellest Version informiert wird. Mehr dazu [HIER](https://www.cphub.net/?id=5#tutorial)~~    
    
 [❗️derzeit steht keine aktuelle Version auf cphup.net zur Verfügung - es ist zu hoffen, dass das Problem zeitnah behoben wird❗️]
 
