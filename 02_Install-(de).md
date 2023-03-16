@@ -9,7 +9,6 @@ auto translate:
 [Nederlands](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=nl&_x_tr_hl=en) | 
 [Polski](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=pl&_x_tr_hl=en) | 
 [Русский](https://github.com/geimist/synOCR/wiki/02_Install-(de)?_x_tr_sl=de&_x_tr_tl=ru&_x_tr_hl=en)   
-<hr>
 
 
 -----
