@@ -753,7 +753,7 @@ Gesucht wird 760/012345-Y-99
 
 Für alle die sich mit dem Thema weiter auseinandersetzen wollen, sei **[diese Seite empfohlen](https://learn.microsoft.com/de-de/dotnet/standard/base-types/regular-expression-language-quick-reference)**.
 
-Hier wird sehr verständlich das Thema erklärt, wobei auch hier die Beispiele oft zu abstrakt sind. Weiterhin ist immer zu beachten, dass nicht alle Variablen / Ausdrücke in `Perl` verfügbar sind und der Syntax manchmal nicht gleich ist, wie zuvor bereits erwähnt.
+Hier wird sehr verständlich das Thema erklärt, wobei auch hier die Beispiele oft zu abstrakt sind. Weiterhin ist immer zu beachten, dass nicht alle Variablen / Ausdrücke mit `grep -P` verfügbar sind und der Syntax manchmal nicht gleich ist, wie zuvor bereits erwähnt.
 
 
 ### Allgemeine Erklärungen zu RegEx
@@ -1005,7 +1005,7 @@ Die Ausgabe der Treffer ist oft nicht vollständig und logisch. Bitte prüft vor
 Es gibt zwei Arten um die Ausführung die  von Regulären Ausdrücken zu steuern.
 Im Normalfall wird die Steuerung durch Parameter beim Programmaufruf definiert. Man kann aber zusätzlich durch sogenannte `InlineOptionen` die Steuerung direkt in der Befehlszeile von regex durchführen.
  
-<u>Die Perl zur Verfügung stehenden InlineOptionen sind:</u><br>
+<u>Die RegEx in der Perl-Syntax zur Verfügung stehenden InlineOptionen sind:</u><br>
 * `i` - IgnoreCase <br>
 * `m` - Multiline <br>
 * `s` - Singleline <br>
