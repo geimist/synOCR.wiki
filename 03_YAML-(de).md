@@ -753,7 +753,7 @@ Gesucht wird 760/012345-Y-99
 
 Für alle die sich mit dem Thema weiter auseinandersetzen wollen, sei **[diese Seite empfohlen](https://learn.microsoft.com/de-de/dotnet/standard/base-types/regular-expression-language-quick-reference)**.
 
-Hier wird sehr verständlich das Thema erklärt, wobei auch hier die Beispiele oft zu abstrakt sind. Weiterhin ist immer zu beachten, dass nicht alle Variablen / Ausdrücke in `grep` verfügbar sind und der Syntax manchmal nicht gleich ist, wie zuvor bereits erwähnt.
+Hier wird sehr verständlich das Thema erklärt, wobei auch hier die Beispiele oft zu abstrakt sind. Weiterhin ist immer zu beachten, dass nicht alle Variablen / Ausdrücke in `Perl` verfügbar sind und der Syntax manchmal nicht gleich ist, wie zuvor bereits erwähnt.
 
 
 ### Allgemeine Erklärungen zu RegEx
@@ -875,10 +875,10 @@ Die Regel hat noch experimentellen Charakter und erreicht noch nicht optimale Tr
 ```
 rule_951:
     tagname: §tagname_RegEx
-    tagname_RegEx: (?i)\b(?>.{0,15}(?![Vorname Nachname|Vorname Nachname])([ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\& ]{0,1}[a-z0-9\p{L}]+))\b\R*\b(?=\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\& ]*\d{0,3}[\.\,\-\:\;\•\|\& ]{0,2}\d{0,3}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\& ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\& ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\& ]{0,3}[a-z\p{L}]+)\b
+    tagname_RegEx: (?i)\b(?>.{0,15}(?![Vorname Nachname|Vorname Nachname])([ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,1}[a-z0-9\p{L}]+))\b\R*\b(?=\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]*\d{0,3}[\.\,\-\:\;\•\|\&\/ ]{0,2}\d{0,3}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/ ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]+)\b
     condition: all
     subrules:
-    - searchstring: (?i)\b(?>.{0,15}(?![Vorname Nachname|Vorname Nachname])([ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\& ]{0,1}[a-z0-9\p{L}]+))\b\R*\b(?=\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\& ]*\d{0,3}[\.\,\-\:\;\•\|\& ]{0,2}\d{0,3}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\& ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\& ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\& ]{0,3}[a-z\p{L}]+)\b
+    - searchstring: (?i)\b(?>.{0,15}(?![Vorname Nachname|Vorname Nachname])([ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,1}[a-z0-9\p{L}]+))\b\R*\b(?=\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]*\d{0,3}[\.\,\-\:\;\•\|\&\/ ]{0,2}\d{0,3}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/ ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]+)\b
       searchtyp: is
       isRegEx: true
 ```
@@ -907,7 +907,7 @@ Gerhard Müller • Am Teich 11 • 12345 • Hohen • Eichen
 ```
  
 <u>Was mag / kann die Regel nicht:</u><br>
-Adressen über mehr als 3 Zeilen, und übermäßig lange Namen / Absender.
+Adressen über mehr als 3 Zeilen außer Leerzeilen, übermäßig lange Namen / Absender und Adressen ohne Straßennamen.
  
 > ⚠️ **Hinweis:**  <br>
 Die Regel muss einem der oben genannten Schemata entsprechen. Dabei ist die Position der Adresse auf dem Dokument allerdings egal. Weiterhin muss das Schema zusammenhängend auf dem Dokument zu finden sein. <br>
@@ -915,13 +915,13 @@ Die Regel muss einem der oben genannten Schemata entsprechen. Dabei ist die Posi
 <u>Aufbau Beispiel:</u>    
 Wir suchen ausgehend von rechts nach links<br>
 Wohnort inclusive Postleitzahl und ggf. Länderkennung<br>
-`[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\& ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\& ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\& ]{0,3}[a-z\p{L}]+`<br>
+`[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/ ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]+`<br>
 Hausnummer / Postfachnummer / Adresszusatz<br>
-`[\.\,\-\:\;\•\|\& ]*\d{0,3}[\.\,\-\:\;\•\|\& ]{0,2}\d{0,3}[a-z\p{L}]{0,2}`<br>
+`[\.\,\-\:\;\•\|\&\/ ]*\d{0,3}[\.\,\-\:\;\•\|\&\/ ]{0,2}\d{0,3}[a-z\p{L}]{0,2}`<br>
 Straßenname<br>
-`\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\& ]{0,2}[a-z\p{L}]`<br>
+`\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]`<br>
 Name / Absender<br>
-`[ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\& ]{0,1}[a-z0-9\p{L}]+`<br>
+`[ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,1}[a-z0-9\p{L}]+`<br>
 Ausschluss der eigenen oder frei gewählter Adressen, wird nicht gesucht / übersprungen, wenn der entsprechende Name beinhaltet ist<br>
 `(?![Vorname Nachname|Vorname Nachname])`<br>
  
@@ -996,6 +996,9 @@ MultiRegEx bedeutet nicht, dass heute die Suche und die Ausgabe der Treffer nich
   
 Setzt man nun den Schalter `multilineregex: true` in der `Hauptregel`, werden `alle Treffer ausgegeben`.
  
+> ⚠️ **Hinweis:**  <br>
+Die Ausgabe der Treffer ist oft nicht vollständig und logisch. Bitte prüft vor dem Einsatz Eure RegEx in der Konsole, wie oben beschrieben. <br> 
+ 
  
 ### InlineOptionen
  
@@ -1023,7 +1026,7 @@ Dieser kleine Abriss ist natürlich nur ein Bruchteil dessen, was die Regulären
 Bitte besucht deshalb auch die Foren Beiträge im [www.synology-forum.de](https://www.synology-forum.de/)  <br>
 
 **[synOCR - GUI für OCRmyPDF](https://www.synology-forum.de/threads/synocr-gui-fuer-ocrmypdf.99647/unread)**  <br>
-**[synOCR - Verwendung Regulärer Ausdrücke - Aufbau einer YAML Datei](https://www.synology-forum.de)** <br>
+**[synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke](https://www.synology-forum.de/threads/synocr-aufbau-einer-yaml-datei-verwendung-regulaerer-ausdruecke.126045/)** <br>
 
 
 Da wir keine Experten (eher sogar Neulinge) auf diesem Gebiet sind, würden wir uns über Kritiken, Verbesserungsvorschläge und Korrekturen freuen.
@@ -1034,4 +1037,3 @@ Abschließend möchten wir Euch folgende Seiten zum Testen Eurer RegEx empfehlen
 https://regex101.com/ <br>
 https://regexr.com/ <br>
 https://www.regextester.com/ <br>
-
