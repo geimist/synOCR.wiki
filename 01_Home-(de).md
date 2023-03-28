@@ -14,9 +14,9 @@ auto translate:
 <hr>
 
 # Willkommen im synOCR Wiki 
-* [Installation](https://git.geimist.eu/geimist/synOCR/wiki/02_Install_de)
-* [erweiterte Regeln mit einer YAML-Datei](https://git.geimist.eu/geimist/synOCR/wiki/03_YAML_de)
-* [FAQ](https://git.geimist.eu/geimist/synOCR/wiki/04_FAQ_de)
+* [Installation](https://github.com/geimist/synOCR/wiki/02_Install-(de))
+* [erweiterte Regeln mit einer YAML-Datei](https://github.com/geimist/synOCR/wiki/03_YAML-(de))
+* [FAQ](https://github.com/geimist/synOCR/wiki/04_FAQ-(de))
 
 ### Was ist synOCR?
 synOCR ist eine einfache GUI für den Dockercontainer OCRmyPDF auf NAS Geräten von Synology.
@@ -29,9 +29,9 @@ Es gehen aber natürlich auch Scan-Apps, welche die Dateien auf dem NAS ablegen.
 * Zweite Voraussetzung ist ein dockerfähgies NAS, d.h. es muss eine x86_64 CPU (Intel oder AMD) oder einen 64bit ARM-CPU haben (aarch64).
 * Docker und OCRmyPDF erfordern in Regel seitens synOCR keinerlei zusätzliche Konfiguration. Um alles Nötige kümmert sich synOCR.
 
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/overview_1.png" width="800" />
+<img src="https://github.com/geimist/synOCR/raw/master/wiki_resources/overview_1.png" width="800" />
 <br>    
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/overview_2.png" width="800" />
+<img src="https://github.com/geimist/synOCR/raw/master/wiki_resources/overview_2.png" width="800" />
 <br> 
 
 -----
