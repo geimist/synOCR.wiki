@@ -55,7 +55,7 @@ A: von der [Entwicklerseite](https://geimist.eu/synOCR/)
 **Registerkarte "Aufgabeneinstellung":**
 * hier den nachstehenden Pfad hineinkopieren:   
 `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh`   
-* für die automatische Ordnerüberwachung (ab Version 1.3.0) muss zusätzlich der Parameter `start` hinzugefügt werden.   
+* für die automatische Ordnerüberwachung (ab [Version 1.3.0](https://geimist.eu/synOCR/)) muss zusätzlich der Parameter `start` hinzugefügt werden.   
 (diese Funktion setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus)    
 `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh start`   
 
