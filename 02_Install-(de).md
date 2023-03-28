@@ -50,7 +50,7 @@ A: von der [Entwicklerseite](https://geimist.eu/synOCR/)
 
 **Registerkarte "Zeitplan":**
 * hier gewünschtes Intervall (z.B. stündlich)
-* ab Version 1.3.0 steht eine automatische Ordnerüberwachung zur Verfügung
+* ab [Version 1.3.0](https://geimist.eu/synOCR/) steht eine automatische Ordnerüberwachung zur Verfügung
 
 **Registerkarte "Aufgabeneinstellung":**
 * hier den nachstehenden Pfad hineinkopieren:   
