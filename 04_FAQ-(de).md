@@ -38,7 +38,7 @@ auto translate:
     Zielpfad: `/usr/syno/synoman/webman/3rdparty/synOCR/etc/synOCR.sqlite`   
    
 ## ➡️ wie kann ich eine bestehende Ordnerstruktur übernehmen?    
-Derzeit kann synOCR den Quellordner nicht rekursiv abarbeiten. Es gibt aber ein [HILFSSKRIPT](https://git.geimist.eu/geimist/synOCR/src/branch/master/recursive_inputdir_workflow.sh), welches dich beim einmaligen rekursiven Abarbeiten (OCRen) des Quellverzeichnises unterstützt und die bisheriger Ordnerstruktur wiederherstellt / beibehält. 
+Derzeit kann synOCR den Quellordner nicht rekursiv abarbeiten. Es gibt aber ein [HILFSSKRIPT](https://github.com/geimist/synOCR/blob/master/recursive_inputdir_workflow.sh), welches dich beim einmaligen rekursiven Abarbeiten (OCRen) des Quellverzeichnises unterstützt und die bisheriger Ordnerstruktur wiederherstellt / beibehält. 
    
 ## ➡️ können auch Bilder im Quellverzeichnis verarbeitet werden?    
 ~~Derzeit kann synOCR nur PDF-Dokumente im Quellordner verarbeiten.~~   
