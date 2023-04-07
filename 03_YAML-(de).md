@@ -293,7 +293,7 @@ rule_01:
 In `synOCR` kann man mittels Regulärer Ausdrücke (kurz: **RegEx**) detaillierte Suchen in Dokumenten durchführen.
 
 Wie bereits erwähnt erfolgt die Suchfunktion mittels `grep`. Dies schränkt den zur Verfügung stehenden Befehls- und den Syntaxumfang etwas ein.
-Zum Einen stehen in grep nicht alle RegEx Parameter wie z.B. `\r \R` zur Verfügung, bzw. werden ignoriert. Zum Zweiten wird mittels `grep` nur Zeilen basiert gesucht.
+Zum Einen stehen in grep nicht alle RegEx Parameter wie z.B. `\z \Z` zur Verfügung, bzw. werden ignoriert. Zum Zweiten wird mittels `grep` nur Zeilen basiert gesucht.
 `grep` behandelt Ein- und Ausgabedaten als Sequenzen von Zeilen, die jeweils durch ein Null-Byte (das ASCII-Zeichen NUL) anstelle eines Zeilenumbruchs abgeschlossen werden. Mittels dem Parameter `grep -z`, der durch den Parameter `multilineregex: true` in der YAML Datei gesetzt wird, kann über mehrere Zeilen im Dokument gesucht werden.
 (Leider führt dies manchmal dazu, das in den Logdateien Fehler ausgegeben werden, und dennoch die richtige Ausgabe erfolgt.)
     
@@ -302,7 +302,7 @@ Zum Einen stehen in grep nicht alle RegEx Parameter wie z.B. `\r \R` zur Verfüg
 ➜ search RegEx for tag ➜ warning: ./synOCR.sh: line 716: command substitution: ignored null byte in input
 Rechnungsnummer_49464818
  
-Eine Überprüfung des Suchergebnisses kann man selbst in der Kommandozeile durchführen und dies ist auch beim Erstellen der Regeln angeraten. Die RegEx Testseiten im Netz helfen bei einer ersten Überprüfung, geben aber oft nicht das exakte Ergebnis wieder, da sie eine andere Programmiersprache und damit Semantik verwenden. Stellt man in der GUI das Loglevel auf `2 (debug mode)`, so wird im Logordner eine Textdatei mit dem OCR-Text abgelegt (nachfolgend `Beispiel.txt`genannt). Zum Testen verwenden wir den Befehl `grep -Pzi "Regex Syntax" "Beispiel.txt"`.
+Eine Überprüfung des Suchergebnisses kann man selbst in der Kommandozeile durchführen und dies ist auch beim Erstellen der Regeln angeraten. Die RegEx Testseiten im Netz helfen bei einer ersten Überprüfung, geben aber oft nicht das exakte Ergebnis wieder, da sie eine andere Programmiersprache und damit Semantik verwenden. Stellt man in der GUI das Loglevel auf `2 (debug mode)`, so wird im Logordner eine Textdatei mit dem OCR-Text abgelegt (nachfolgend `Beispiel.txt` genannt). Zum Testen verwenden wir den Befehl `grep -Pzi "Regex Syntax" "Beispiel.txt"`.
 
 <u>Beispiel:</u>    
 `grep -Pzi "(?|(Versicherung\s*\S*))\s*\n*\K(?:\d*\s*\d*\s*\d*)" "Beispiel.txt"`
@@ -431,7 +431,7 @@ rule_600:
 ```
  
 > ⚠️ **Hinweis:**  <br>
-Man kann die Wortsuche auch mittels RegEx darstellen und ggf. sogar erweitern / verfeinern. Dabei ist zu beachten, dass bei `tagname_RegEx:` der Suchausdruck in Klammern stehen muss, also nicht Suchausdruck, sondern `(Suchausdruck)`. Es wird somit eine `Capturing Group` gebildet. <br>
+Man kann die Wortsuche auch mittels RegEx darstellen und ggf. sogar erweitern / verfeinern. Dabei empfehlen wir, den Suchausdruck in Klammern zu setzen, also nicht Suchausdruck, sondern `(Suchausdruck)`. Es wird somit eine `Capturing Group` gebildet. <br>
  
  
 ### RegEx Regel - Allgemeine Abfragen
@@ -461,6 +461,7 @@ Gesucht wird variabler Kontoname ➜ Teilausdruck davor UND dahinter incl. "*Kon
 ```
  
 > ⚠️ **Hinweis:** Ob die Groß- und Kleinschreibung beachtet werden soll oder nicht, wird durch `casesensitive: true / false` definiert. Standard ist `false`, falls der Wert nicht gesetzt ist.<br>
+Bei der Hauptregel muss die InlineOption (?i) gesetzt werden, wenn man `casesensitive: false` haben möchte, und weggelassen werden, wenn man `casesensitive: true` braucht. Siehe hierzu InlineOptionen weiter unten.<br>
  
 ```
 rule_710:
@@ -500,10 +501,10 @@ Somit hat die Form der Regel eine wichtige Bedeutung.<br>
 ```
 rule_800:
     tagname: §tagname_RegEx
-    tagname_RegEx: (?i)(?<=Rechnung|Auszug|bersicht).+\K(?:Januar|Februar|M.rz|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)
+    tagname_RegEx: (?i)(?<=Rechnung|Auszug|bersicht).+\K(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)
     condition: all
     subrules:
-    - searchstring: (?<=Rechnung|Auszug|bersicht).+\K(?:Januar|Februar|M.rz|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)
+    - searchstring: (?<=Rechnung|Auszug|bersicht).+\K(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)
       searchtyp: contains
       isRegEx: true
       source: content
@@ -612,7 +613,7 @@ Suchreihenfolge stoppt hinter letzter Zahl an nächsten unbekannten Buchstaben /
 ➜ Zutreffend überall
  
 > ⚠️ **Hinweis:** <br>
-Dieser Aufwand im Suchstring wurde hier betrieben, um nicht gewünschte Suchergebnisse wie zB. Rechnungsdatum, Rechnungsperiode oder Rechnungszeitraum, auszuschließen, auch wenn dadurch das Durchsuchen der Dokumente länger dauert.<br>
+Dieser Aufwand im Suchstring wurde hier betrieben, um nicht gewünschte Suchergebnisse wie zB. Rechnungsdatum, Rechnungsperiode oder Rechnungszeitraum auszuschließen, auch wenn dadurch das Durchsuchen der Dokumente länger dauert.<br>
  
  
 ```
@@ -657,7 +658,7 @@ Gesucht wird 12345 nach ...Kontonummer...
 ➜ Zutreffend überall
  
 > ⚠️ **Hinweis:** <br>
-Es werden natürlich leider auch alle Kontonummern am Ende der Seiten gefunden, wenn nicht im Text "*Kontonummer*" gefunden wird. Diese können dann nur mit `searchtyp: is not` siehe Bsp. Rule_500 ausgeschlossen werden.<br>
+Es werden natürlich leider auch alle Kontonummern am Ende der Seiten gefunden, wenn nicht im Text "*Kontonummer*" gefunden wird. Diese können dann nur mit z.B. `searchtyp: is not` siehe Bsp. Rule_500 ausgeschlossen werden.<br>
  
 
 ```
@@ -684,10 +685,10 @@ Gesucht wird 12345 nach ...Versicherungsnummer...
 ```
 rule_806:
     tagname: Kontoauszug_§tagname_RegEx
-    tagname_RegEx: (?i)(?<=Auszug)\D{1,}\K(?:\d{2})\b
+    tagname_RegEx: (?i)(?<=Auszug)\D{1,}\K(?:\d{2})\b(?=\s)
     condition: all
     subrules:
-    - searchstring: (?<=Auszug)\D{1,}\K(?:\d{2})\b
+    - searchstring: (?<=Auszug)\D{1,}\K(?:\d{2})\b(?=\s)
       searchtyp: contains
       isRegEx: true
       source: content
@@ -854,13 +855,36 @@ Wir suchen also erst nach dem Namen und dann überprüfen wir, ob das Dokument a
 
                 rename tag is: "_D1234 1234"
 ```
-Mit dieser Variante können verschiedene unbekannte und alternierende Suchkonzepte verwirklicht werden. Leider ist es derzeit nicht möglich, diese oder mehrere Ergebnisse in die Benennung einfließen lassen zu können.
+Mit dieser Variante können verschiedene unbekannte und alternierende Suchkonzepte verwirklicht werden. Leider ist es derzeit nicht möglich, mehrere verschiedene Ergebnisse in die Benennung einfließen lassen zu können.
 
 Nur VAR_B abzufragen ist zB. mit
 ```
 \b(?=(?<VAR_A>(20[2-9]{1}[2-9]{1}|20[3-9]{1}[0-9]{1}))|(?<VAR_B>(19\d{2}|20\d[0-1])))((\k<VAR_B>))
 ```
 möglich.
+
+
+Ein weiteres Beispiel zeigt, dass man aber auch in einfache Regeln alternative Suchbegriffe integrieren kann, um so recht einfach die Anzahl der Regeln zu reduzieren.
+
+<u>Hier ein Beispiel:</u>
+```
+rule_330:
+    tagname: Cortal_Consorsbank_§tagname_RegEx
+    targetfolder: /volume1/Cortal_Consors
+    tagname_RegEx: (?i)(Tagesgeldkonto|Verrechnungskonto|Jahressteuerbescheinigung|Information|Monatsreport|Wertpapierdepotauszug|Jahresdepotauszug|Quartalsdepotauszug|Gesamtkostenübersicht)
+    condition: all
+    subrules:
+    - searchstring: (Tagesgeldkonto|Verrechnungskonto|Jahressteuerbescheinigung|Information|Monatsreport|Wertpapierdepotauszug|Jahresdepotauszug|Quartalsdepotauszug|Gesamtkostenübersicht)
+      searchtyp: contains
+      isRegEx: true
+      multilineregex: false
+    - searchstring: Consors
+      searchtyp: contains
+      isRegEx: false
+      source: content
+      casesensitive: false
+```
+Hier werden verschiedene Suchbegriffe direkt verwendet, um letztendlich in einer Regel einen vollständigen tag zu generieren. Dabei werden alle nötigen Suchwörter der zugehörigen Dokumente in einer Regel zusammengefasst. Wichtig ist die Reihenfolge, da immer der erste gefundene Treffer ausgegeben wird.
 
 
 ### Absender mittels Adresse identifizieren / Suchausschluß von Begriffen
@@ -1012,7 +1036,8 @@ Im Normalfall wird die Steuerung durch Parameter beim Programmaufruf definiert. 
 * `x` - IgnorePatternWhitespace <br>
  
 > ⚠️ **Hinweis:**  <br>
-`Singleline` bewirkt, dass die Eingabezeichenfolge als eine einzige Zeile behandelt wird. <br>
+`IgnoreCase` muss in der Hauptregel gesetzt werden, wenn man es verwenden will. Hierzu bietet synOCR derzeit noch keinen "Schalter" wie in subrules. <br>
+`Singleline` bewirkt, dass die Eingabezeichenfolge als eine einzige Zeile behandelt wird. Diese Option ist bei synOCR derzeit noch nicht verfügbar. <br>
 `IgnorePatternWhitespace` bewirkt lediglich das Ignorieren der Leerzeichen im Syntax der RegEx, jedoch nicht in der Eingabezeichenfolge selbst. <br>
  
 Das Setzen der Option erfolgt mit `(?imnsx)`, das Deaktivieren mittels `(?-imnsx)`.
