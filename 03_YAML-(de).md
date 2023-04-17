@@ -59,11 +59,11 @@ Bestehende *einfache* Tags werden ebendort in einer Textdatei als Backup gesiche
 Die Regeldatei lässt sich in jedem Texteditor (Word ist *KEIN* Texteditor!) bearbeiten.    
 💡 Tipp: verwende den DSM Texteditor aus dem Paketzentrum.
 
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/button_rule_convert_1.png" width="500" />
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/button_rule_convert_1.png" width="500" />
 <br>    
 wird zu <br>   
 
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/button_rule_convert_2.png" width="500" />
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/button_rule_convert_2.png" width="500" />
 <br>    
 
  
@@ -498,6 +498,7 @@ Somit hat die Form der Regel eine wichtige Bedeutung.<br>
 
 ### RegEx Regel - Spezielle Abfragen
 
+💡 Update: 10.04.2023 <br>
 ```
 rule_800:
     tagname: §tagname_RegEx
@@ -559,13 +560,14 @@ Gesucht wird Jahr nach ...Rechnung|Auszug|Übersicht|Bescheid...
 ➜ Zutreffend bei: Banken (bspw. Barclays, Hypo), Providern (bspw. Telekom, Freenet, Vodafone), Ämtern, Behörden (bspw. Finanzamt), Energieversorgern (bspw. E.on, Stadtwerken)
 
 
+💡 Update: 17.04.2023 <br>
 ```
 rule_802:
     tagname: Rechnungsnummer_§tagname_RegEx
-    tagname_RegEx: (?i)(?|(Rechnung\D*([N|n]um\S+|Nr[\.\-\:\;\/\|\s]*)|(RE[\.\-\:\;\/\|\s]*NR)\S*)\s+?\K(\S*\s*?(\s*\d)+))+\b
+    tagname_RegEx: (?i)(?|(((Rechnung\S{0,2})|(Beleg\S{0,2})|(Lieferschein\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?\K(\S*\s*?(\s*\d)+))+\b
     condition: all
     subrules:
-    - searchstring: (?|(Rechnung\D*([N|n]um\S+|Nr[\.\-\:\;\/\|\s]*)|(RE[\.\-\:\;\/\|\s]*NR)\S*)\s+?\K(\S*\s*?(\s*\d)+))+\b
+    - searchstring: (?|(((Rechnung\S{0,2})|(Beleg\S{0,2})|(Lieferschein\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?\K(\S*\s*?(\s*\d)+))+\b
       searchtyp: is
       isRegEx: true
       source: content
@@ -682,6 +684,7 @@ Gesucht wird 12345 nach ...Versicherungsnummer...
 ➜ Zutreffend überall
 
 
+💡 Update: 10.04.2023 <br>
 ```
 rule_806:
     tagname: Kontoauszug_§tagname_RegEx
@@ -893,16 +896,16 @@ Dieser Absatz befasst sich mit der Suche der Absenderadresse. Die Verwendung ein
 In unserem Fall wird zusätzlich die eigene Adresse, also um genau zu sein, der eigene Name mit abgefragt, um die eigene Adresse auszuschließen bzw. nicht zu erfassen.
 
 > ⚠️ **Hinweis:**  <br>
-Die Regel hat noch experimentellen Charakter und erreicht noch nicht optimale Trefferquoten. <br>
+Die Regel erreicht inzwischen eine recht hohe Trefferquoten. <br>
 
-<u>Hier erst einmal die Regel selbst:</u>
+<u>Hier erst einmal die Regel selbst:</u> 💡 Update: 17.04.2023 <br>
 ```
 rule_951:
     tagname: §tagname_RegEx
-    tagname_RegEx: (?i)\b(?>.{0,15}(?![Vorname Nachname|Vorname Nachname])([ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,1}[a-z0-9\p{L}]+))\b\R*\b(?=\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]*\d{0,3}[\.\,\-\:\;\•\|\&\/ ]{0,2}\d{0,3}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/ ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]+)\b
+    tagname_RegEx: (?i)(?=^([^1]*(1([^2]|$)|12([^3]|$)|123([^4]|$)|1234([^5]|$)|12345([^6]|$)(123456([^L])|$))?)*$)^(?>(^([a-z0-9\-\p{L}]+?[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]+?[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]+)))\b\N*?\b(?=\W{1,}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,2}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{1,3}\d{0,4}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}\d{0,4}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}\d{5}[\.\,\-\:\;\•\|\&\/*\!\ ]{0,3}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]+)\b
     condition: all
     subrules:
-    - searchstring: (?i)\b(?>.{0,15}(?![Vorname Nachname|Vorname Nachname])([ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,1}[a-z0-9\p{L}]+))\b\R*\b(?=\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]*\d{0,3}[\.\,\-\:\;\•\|\&\/ ]{0,2}\d{0,3}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/ ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]+)\b
+    - searchstring: (?=^([^1]*(1([^2]|$)|12([^3]|$)|123([^4]|$)|1234([^5]|$)|12345([^6]|$)(123456([^L])|$))?)*$)^(?>(^([a-z0-9\-\p{L}]+?[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]+?[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]+)))\b\N*?\b(?=\W{1,}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,2}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{1,3}\d{0,4}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}\d{0,4}[a-z\p{L}]{0,2}\b\R*\b[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}\d{5}[\.\,\-\:\;\•\|\&\/*\!\ ]{0,3}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]+)\b
       searchtyp: is
       isRegEx: true
 ```
@@ -928,10 +931,14 @@ Lange-Bonner-Strasse 203H
 DE 40000 Düsseldorf
 
 Gerhard Müller • Am Teich 11 • 12345 • Hohen • Eichen
+
+Genial AG Postfach 1460 05872 Bonn
+
+Total Versicherung AG * 14329 Berlin
 ```
  
 <u>Was mag / kann die Regel nicht:</u><br>
-Adressen über mehr als 3 Zeilen außer Leerzeilen, übermäßig lange Namen / Absender und Adressen ohne Straßennamen.
+Adressen über mehr als 3 Zeilen außer Leerzeilen.<br>
  
 > ⚠️ **Hinweis:**  <br>
 Die Regel muss einem der oben genannten Schemata entsprechen. Dabei ist die Position der Adresse auf dem Dokument allerdings egal. Weiterhin muss das Schema zusammenhängend auf dem Dokument zu finden sein. <br>
@@ -939,19 +946,30 @@ Die Regel muss einem der oben genannten Schemata entsprechen. Dabei ist die Posi
 <u>Aufbau Beispiel:</u>    
 Wir suchen ausgehend von rechts nach links<br>
 Wohnort inclusive Postleitzahl und ggf. Länderkennung<br>
-`[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/ ]{0,3}\d{5,6}[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,3}[a-z\p{L}]+`<br>
+`\b[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]{0,2}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}\d{5}[\.\,\-\:\;\•\|\&\/*\!\ ]{0,3}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z\p{L}]+)\b`<br>
 Hausnummer / Postfachnummer / Adresszusatz<br>
-`[\.\,\-\:\;\•\|\&\/ ]*\d{0,3}[\.\,\-\:\;\•\|\&\/ ]{0,2}\d{0,3}[a-z\p{L}]{0,2}`<br>
+`[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{1,3}\d{0,4}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}\d{0,4}[a-z\p{L}]{0,2}\b`<br>
 Straßenname<br>
-`\W{1,4}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]+[\.\,\-\:\;\•\|\&\/ ]{0,2}[a-z\p{L}]`<br>
+`\b(?=\W{1,}[a-z\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,2}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,2}[a-z\p{L}]+`<br>
 Name / Absender<br>
-`[ ]{0,1}[a-z0-9\p{L}]*[\.\,\-\:\;\•\|\&\/ ]{0,1}[a-z0-9\p{L}]+`<br>
+`^(?>(^([a-z0-9\-\p{L}]+?[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]+?[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]*[\.\,\-\:\;\•\|\&\/*\!\(\)\ ]{0,3}[a-z0-9\-\p{L}]+)))\b`<br>
 Ausschluss der eigenen oder frei gewählter Adressen, wird nicht gesucht / übersprungen, wenn der entsprechende Name beinhaltet ist<br>
-`(?![Vorname Nachname|Vorname Nachname])`<br>
+`(?=^([^1]*(1([^2]|$)|12([^3]|$)|123([^4]|$)|1234([^5]|$)|12345([^6]|$)(123456([^L])|$))?)*$)`<br>
  
 > ⚠️ **Hinweis:**  <br>
-Bitte beachten, dass die einzelnen Abschnitte oben nur "zusammengesetzt" eine definierte Regel ergeben. <br>
+Bitte beachten, dass die einzelnen Abschnitte oben nur "wie oben zusammengesetzt" eine definierte Regel ergeben. <br>
  
+<u>Zum Ausfüllen des eigenen Namens in der Regel:</u><br>
+Bitte tragt den Nachnamen wie folgt ein <br>
+`^([^1]*(1([^2]|$)|12([^3]|$)|123([^4]|$)|1234([^5]|$)|12345([^6]|$)(123456([^L])|$))?)*$`<br>
+Buchstabe 1 des Nachnamens usw.. "L" ist der letzte Buchstabe. <br>
+Braucht Ihr mehr Buchstaben dann immer diesen Block <br>
+`|12345([^6]|$)`<br>
+wieder hinzukopieren und entsprechend ändern. <br>
+Beispiel: <br>
+`^([^1]*(1([^2]|$)|12([^3]|$)|123([^4]|$)|1234([^5]|$)|12345([^6]|$)|123456([^7]|$)|1234567([^8]|$)(12345678([^L])|$))?)*$`<br>
+Damit stellen wir sicher, das unser eigener Name bei der Suche ignoriert wird.<br>
+  
 Normalerweise ist per Programmvoreinstellung die `Abarbeitung` der `RegEx` von `links nach rechts` vorgesehen. Außerdem erfolgt die Abarbeitung der Regel dabei idealerweise einem linearen Muster.<br>
 In unserer RegEx aus diesem Beispiel handelt es sich allerdings um ein "Rückverfolgungskonstrukt", welches nicht linear abgearbeitet werden kann.<br>
 Dadurch können derarte Konstrukte, welche die Übereinstimmung quasi "rückwärts" und nicht linear prüfen können, meist sehr System lastig sein.<br>  
@@ -988,8 +1006,8 @@ Bei Erstellung und Probe der Funktionsweise unter https://regex101.com/ <br> zur
 In diesem Bild zu sehen, sind die Schritte und Zeit, die bei Regel 951 siehe oben mit 10 Suchmustern an einem Kontrolltext benötigt werden. Diese Werte sind natürlich abhängig vom zu durchsuchenden Text und schwanken deutlich.
 Jedoch lässt sich so die RegEx optimieren, und die Belastung der DS reduzieren. <br>
 
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/2023_03_14_synOCR_wiki_struppix_01.png" width="200" /> <br>
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/2023_03_14_synOCR_wiki_struppix_03.png" width="700" /> <br>
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/2023_03_14_synOCR_wiki_struppix_01.png" width="200" /> <br>
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/2023_03_14_synOCR_wiki_struppix_03.png" width="700" /> <br>
 
 Mit dem Debugger kann man sich jeden Treffer mit dem Player anschauen, um bspw. den nicht linearen Ablauf zu verstehen und zu optimieren.<br>
 <br> 
@@ -1005,10 +1023,10 @@ Mit dem Debugger kann man sich jeden Treffer mit dem Player anschauen, um bspw. 
 * Loockbehind `?<`, `?<!`<br>
 * Begrenzungen, wie Wortgrenzen `\b`, Zeilenanfang `^`,`\A`, Zeilenende `\Z`, und natürlich sinnvolle Gruppierungen.<br>
  
-Die letzten Bilder zeigen wieder Regel 951 nach diversen Optimierungen mit sogar 16 Suchmustern im Kontrolltext.
+Die letzten Bilder zeigen wieder Regel 951 nach diversen Optimierungen mit sogar 30 Suchmustern im Kontrolltext.
  
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/2023_03_14_synOCR_wiki_struppix_05.png" width="180" /><br>
-<img src="https://git.geimist.eu/geimist/synOCR/raw/branch/master/wiki/yaml/2023_03_14_synOCR_wiki_struppix_04.png" width="700" /><br>
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/2023_04_17_synOCR_wiki_struppix_05.png" width="180" /><br>
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/2023_04_17_synOCR_wiki_struppix_04.png" width="700" /><br>
  
 
  
