@@ -684,14 +684,14 @@ Gesucht wird 12345 nach ...Versicherungsnummer...
 ➜ Zutreffend überall
 
 
-💡 Update: 10.04.2023 <br>
+💡 Update: 18.04.2023 <br>
 ```
 rule_806:
     tagname: Kontoauszug_§tagname_RegEx
-    tagname_RegEx: (?i)(?<=Auszug)\D{1,}\K(?:\d{2})\b(?=\s)
+    tagname_RegEx: (?i)(?|(.*?((Auszug\S{0,2})|(Finanzreport\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?)\K(?:\d{2})\b(?=\s)
     condition: all
     subrules:
-    - searchstring: (?<=Auszug)\D{1,}\K(?:\d{2})\b(?=\s)
+    - searchstring: (?i)(?|(.*?((Auszug\S{0,2})|(Finanzreport\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?)\K(?:\d{2})\b(?=\s)
       searchtyp: contains
       isRegEx: true
       source: content
