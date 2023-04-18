@@ -691,7 +691,7 @@ rule_806:
     tagname_RegEx: (?i)(?|(.*?((Auszug\S{0,2})|(Finanzreport\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?)\K(?:\d{2})\b(?=\s)
     condition: all
     subrules:
-    - searchstring: (?i)(?|(.*?((Auszug\S{0,2})|(Finanzreport\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?)\K(?:\d{2})\b(?=\s)
+    - searchstring: (?|(.*?((Auszug\S{0,2})|(Finanzreport\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?)\K(?:\d{2})\b(?=\s)
       searchtyp: contains
       isRegEx: true
       source: content
