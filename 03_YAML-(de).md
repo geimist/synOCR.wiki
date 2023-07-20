@@ -236,29 +236,30 @@ rule_01:
 
 &nbsp;➜ `postscript:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• optional     
+&nbsp;&nbsp;&nbsp;&nbsp;• Mit `postscript:` kannst du ein Shellkommando beim Erfüllen einer Regel ausführen lassen.    
 &nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `postscript: <VALUE>` (ein Leerzeichen zwischen Doppelpunkt & VALUE)    
 &nbsp;&nbsp;&nbsp;&nbsp;• VALUE kann ein einzeiliges Skript oder der absolute Pfad zu einem Shellskript sein   
-&nbsp;&nbsp;&nbsp;&nbsp;• Mit `postscript:` kannst du ein Shellkommando beim Erfüllen einer Regel ausführen lassen.    
 &nbsp;&nbsp;&nbsp;&nbsp;• Der Befehl muss von den limitierten Rechten des Systembenutzers `synOCR` ausgeführt werden können.   
 
 &nbsp;➜ `apprise_call:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• optional     
+&nbsp;&nbsp;&nbsp;&nbsp;• Mit `apprise_call:` kannst du eine spezielle Benachrichtigung beim Erfüllen einer Regel ausführen lassen.   
 &nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `apprise_call: <VALUE>` (ein Leerzeichen zwischen Doppelpunkt & VALUE)    
 &nbsp;&nbsp;&nbsp;&nbsp;• VALUE kann ein einzellner Appriseaufruf sein, oder mehrere (dann mit Leerzeichen getrennt)   
-&nbsp;&nbsp;&nbsp;&nbsp;• Mit `apprise_call:` kannst du eine spezielle Benachrichting beim Erfüllen einer Regel ausführen lassen.   
 &nbsp;&nbsp;&nbsp;&nbsp;• Eine ausgelöste Benachrichtigung erfolgt zusätzlich zu dem in der GUI definierten Appriseaufruf.    
 
 &nbsp;➜ `apprise_attachment:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• optional     
 &nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `apprise_attachment: <VALUE>` (ein Leerzeichen zwischen Doppelpunkt & VALUE)    
 &nbsp;&nbsp;&nbsp;&nbsp;• VALUE ist `true` / `false`    
-&nbsp;&nbsp;&nbsp;&nbsp;• Mit `true` wird die Ausgabedatei mit der Apprise Benachrichting beim Erfüllen einer Regel versendet (sofern der Service das zulässt).   
+&nbsp;&nbsp;&nbsp;&nbsp;• Die Ausgabedatei wird mit der Apprise Benachrichtigung beim Erfüllen einer Regel versendet     
+&nbsp;&nbsp;&nbsp;&nbsp;• Der Apprise Service muss Dateianhänge unterstützen.   
 
 &nbsp;➜ `notify_lang:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• optional     
 &nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `notify_lang: <DSM lang code>` (ein Leerzeichen zwischen Doppelpunkt & VALUE)    
 &nbsp;&nbsp;&nbsp;&nbsp;• VALUE ist der DSM Sprachcode (chs|cht|csy|dan|enu|fre|ger|hun|ita|jpn|krn|nld|nor|plk|ptb|ptg|rus|spn|sve|tha|trk)    
-&nbsp;&nbsp;&nbsp;&nbsp;• Hiermit kann die Sprache der Apprise Benachrichting mit dem Erfüllen einer Regel geändert werden.   
+&nbsp;&nbsp;&nbsp;&nbsp;• Hiermit kann die Sprache der Apprise Benachrichtigung mit dem Erfüllen einer Regel geändert werden.   
 
 &nbsp;➜ `condition:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• wie viele Suchregeln erfüllt sein müssen, damit die Regel erfüllt wird    
