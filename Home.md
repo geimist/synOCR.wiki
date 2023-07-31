@@ -17,11 +17,12 @@ auto translate:
 * [Installation](https://github.com/geimist/synOCR/wiki/02_Install-(de))
 * [erweiterte Regeln mit einer YAML-Datei](https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 * [FAQ](https://github.com/geimist/synOCR/wiki/04_FAQ-(de))
+* [Hier geht's zum Youtube Dokukanal von synOCR](https://www.youtube.com/channel/UCGvUyVaALmUbiKI28e4Zxpg)
 
 ### Was ist synOCR?
 synOCR ist eine einfache GUI für den Dockercontainer OCRmyPDF auf NAS Geräten von Synology.
 
-Einfach gesagt: Damit kannst du OCR auf (gescannte) PDF-Dokumente anwenden. synOCR kann anschließend nach Tags und Datum in den Dokumenten suchen, diese nach einem individuellen Muster umbenennen und nach Kategorien in regelbasierte Ordner einsortieren. Durch Verwendung von Hardlinks entsteht kein erhöhter Speicherplatzbedarf, sofern ein Dokument in mehrere Kategorieordner einsortiert werden muss.
+Einfach gesagt: Damit kannst du OCR auf (gescannte) PDF-Dokumente anwenden. synOCR kann anschließend nach Tags und Datum in den Dokumenten suchen, diese nach einem individuellen Muster umbenennen und nach Kategorien in regelbasierte Ordner einsortieren. Durch Verwendung von Hardlinks entsteht kein erhöhter Speicherplatzbedarf, sofern ein[] Dokument in mehrere Kategorieordner einsortiert werden muss.
 
 ### Welche Voraussetzungen müssen erfüllt sein?
 * Idealerweise nutzt man seinen Workflow in Verbindung mit einem netzwerkfähigen Dokuementenscanner.   
