@@ -11,6 +11,11 @@ auto translate:
 [![pl](https://flagcdn.com/w20/pl.png)](http://translate.google.com/translate?js=n&sl=auto&tl=pl&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 [![ru](https://flagcdn.com/w20/ru.png)](http://translate.google.com/translate?js=n&sl=auto&tl=ru&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 
+Links: [![synOCR - GUI für OCRmyPDF ](https://www.struppix.com/564646646/syn_forum_signatur/synOCR_60_60.png)](https://www.synology-forum.de/threads/synocr-gui-fuer-ocrmypdf.99647/unread)
+[![synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke ](https://www.struppix.com/564646646/syn_forum_signatur/synOCR_YAML_RegEx_blue_120_32.png)](https://www.synology-forum.de/threads/synocr-aufbau-einer-yaml-datei-verwendung-regulaerer-ausdruecke.126045/)
+[![YouTube Kanal](https://www.struppix.com/564646646/syn_forum_signatur/Synology_Forum_Signatur_synOCR_YT_96_32.png)](https://www.youtube.com/channel/UCGvUyVaALmUbiKI28e4Zxpg)
+
+
 # synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke
 
 ## Vorwort
@@ -40,7 +45,7 @@ Ist aber ein umfangreicherer Workflow abzubilden, so werden mit einer externen R
 ### Allgemeine Hinweise
 
 • Regelnamen (z.B. `rule_01`) bestehen nur aus Buchstaben und Zahlen, dürfen aber nicht mit einer Zahl beginnen   
-• die Reihenfolge der gefunden Tags kann man über die alphabetische Reihenfolge der Regelnamen steuern   
+• die Reihenfolge der gefunden Tags kann man über die alphabetische oder numerische Reihenfolge der Regelnamen steuern   
 • damit die erweiterte Regeldatei als solche erkannt wird, muss irgendwo darin die nachstehende Zeile enthalten sein:   
 ```# synOCR_YAMLRULEFILE```    
 • es ist sehr wichtig, die korrekten Einrückungen einzufügen    
@@ -54,9 +59,10 @@ Ist aber ein umfangreicherer Workflow abzubilden, so werden mit einer externen R
  <br>
  
 ### Wie wird die Regeldatei erstellt?   
-Der schnellste Weg geht über den Button in der GUI. Dabei werden auch bereits 'einfache' Tags aus der GUI in das YAML Format konvertiert. Die Regeldatei wird über diesen automatischen Weg im Inputordner erstellt. Man kann diese Datei aber auch an einen beliebigen andern Pfad speichern. Der absolute Pfad ist natürlich in der GUI zu hinterlegen.    
+
+Der schnellste Weg geht über den Button in der GUI. Dabei werden auch bereits 'einfache' Tags aus der GUI in das YAML Format konvertiert. Die Regeldatei wird über diesen automatischen Weg im angegebenen Inputordner erstellt. Man kann diese Datei aber auch an einen beliebigen andern Pfad speichern. Der absolute Pfad ist natürlich in der GUI zu hinterlegen.    
 Bestehende *einfache* Tags werden ebendort in einer Textdatei als Backup gesichert.    
-Die Regeldatei lässt sich in jedem Texteditor (Word ist *KEIN* Texteditor!) bearbeiten.    
+Die Regeldatei lässt sich in jedem Texteditor (Word ist *KEIN* Texteditor!) und dem [YAML-Editor](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#der-yaml-editor) bearbeiten.    
 💡 Tipp: verwende den DSM Texteditor aus dem Paketzentrum.
 
 <img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/button_rule_convert_1.png" width="500" />
@@ -68,6 +74,7 @@ wird zu <br>
 
  
 ### Eine ganz einfache Regel
+
 * enthält der OCR-Text `Apple Inc.`, so soll der Tag `teuer` gesetzt werden:
 
 ```
@@ -82,6 +89,7 @@ rule_02:
      
  
 ### Mehrere Bedingungen
+
 Es können auch mehrere Bedingungen in Unterregeln definiert werden.   
 Müssen alle erfüllt werden, nur eine oder darf gar keine erfüllt sein, damit die Bedingung *wahr* ist?   
 Das definiert der Wert `condition:`
@@ -137,7 +145,7 @@ Dazu muss man zunächst wissen, dass die Suche in synOCR mit dem Kommandozeilenp
 
 > ⚠️ **Hinweis:**  <br>
 Ggf. kann in diesem Zusammenhang nicht mehr nach Zeilenanfängen (`^`) und -enden (`$`) gesucht werden.
-Bitte beachtet die weiteren Erklärungen und Hinweise in den `Tipps und Tricks`<br>
+Bitte beachtet die weiteren Erklärungen und Hinweise in den [Tipps und Tricks](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#tipps-und-tricks--allgemeine-erkl%C3%A4rungen-und-weitere-regeln)<br>
 
      
 In der Praxis kann das dann so aussehen (der Parameter ist an beiden Stellen optional):
@@ -319,6 +327,29 @@ rule_01:
 
 
 
+## Der YAML-Editor
+
+Eine weitere Lösung um seine YAML-Dateien zu erstellen und bearbeiten, ist der `YAML-Editor`. Dieser basiert derzeit auf Excel und bietet neben Im- und Export verschiedenste Kopier- und Verschiebefunktionen, die Fehlereinflüsse durch falsche Formatierungen im Vergleich zur Text basierten Arbeitsweise wie oben beschrieben, ausschließen. Weiterhin können Regeln deaktiviert werden. Es erfolgt eine automatische Nummerierung uvm. Die Bearbeitung unserer YAML-Datei wird damit wesentlich komfortabler und userfreundlicher.
+
+Die aktuellste Version des [YAML-Editor](https://raw.githubusercontent.com/geimist/synOCR/master//YAML-Editor/synOCR_YAML_Editor_Version_01_04_02_2023_08_04.zip).
+
+<img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/2023_08_10_synOCR_wiki_struppix_06.png" width="800" /><br>
+
+
+### Die Funktionen
+
+Derzeit stehen im YAML-Editor folgende Funktionen zumeist per Menu zur Verfügung:<br>
+• Im- und Export in jeweils 2 Varianten<br>
+• Kommentarzeile für jede rule und subrule<br>
+• rule / subrule hinzufügen, löschen, kopieren, verschieben<br>
+• Nummerierung durchgehend, per Default automatisch<br>
+• Alle Values per DropDown Menu verfügbar<br>
+• Filterfunktion für alle Values<br>
+• Regeln bzw. Regelblöcke de- / aktivieren<br>
+• Spalten aus- und einblenden<br>
+
+
+
 ## Aufbau der YAML Datei / Reguläre Ausdrücke
 
 In `synOCR` kann man mittels Regulärer Ausdrücke (kurz: **RegEx**) detaillierte Suchen in Dokumenten durchführen.
@@ -342,7 +373,7 @@ Eine Überprüfung des Suchergebnisses kann man selbst in der Kommandozeile durc
 
 <u>Erklärung der Parameter:</u>   
 `-P` ➜ Perl-RegEx soll verwendet werden (Standard für RegEx in synOCR)   
-`-z` ➜ Multiline-RegEx (siehe oben und Tipps und Tricks)  
+`-z` ➜ Multiline-RegEx (siehe [oben](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#regex-%C3%BCber-mehrere-zeilen-ab-v140) und [Tipps und Tricks](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#tipps-und-tricks--allgemeine-erkl%C3%A4rungen-und-weitere-regeln))  
 `-i` ➜ case-insensitive (Groß- Kleinschreibung wird ignoriert - Standard für RegEx in synOCR)   
     
 </span>   
@@ -352,6 +383,10 @@ Eine Überprüfung des Suchergebnisses kann man selbst in der Kommandozeile durc
 Es wird empfohlen die Kategorien in Blöcke zu unterteilen. Hintergrund ist die `Reihenfolge` der `Suche` und `Benennung` der Dateien.
 synOCR durchsucht Dokumente anhand der Regeln von hinten nach vorne. Die Benennung erfolgt von vorne nach hinten.
 Deswegen unterteilen wir die Regeln exemplarisch in Blöcke.
+
+> ⚠️ **Hinweis:**  <br>
+Bei der Verwendung des YAML-Editors ist die Blockweise Nummerierung wie in der Tabelle gezeigt, nicht mehr notwendig.<br>
+Dies wurde lediglich für die Text basierte Arbeitsweise vorgeschlagen, um freie Nummern beim Einfügen zusätzlicher Regeln zu haben,	und das erneute Durchnummerieren der nachfolgenden Regeln zu umgehen.<br>
 
  Regel
 | Nummer      | Kategorie                 | Beispiele                                           |
@@ -372,7 +407,7 @@ Dadurch stellen wir sicher, dass die richtige Reihenfolge der gewünschten Benen
 2023_02_28_Auto_Mercedes_XX_XX123_Kundennummer_456_Rechnungsnummer_789<br>
 
 
-Im Folgenden wollen wir mit diesen Schemata anhand einiger konkreter Beispiele den Aufbau erläutern. Dabei sind zum praktischen Bezug bei einigen Regeln Beispiele genannt, wo diese angewendet werden können / zutreffend sind.
+Im Folgenden wollen wir mit diesen Schemata anhand einiger konkreter Beispiele den Aufbau erläutern. Dabei sind zum praktischen Bezug bei einigen Regeln Beispiele genannt, wo diese angewendet werden können / zutreffend sind.  <br>
 
 
 ### Einfache Regel - Hauptkategorie
@@ -395,7 +430,7 @@ Die einfache *Wortsuche* in der Haupt- und / oder Unterkategorie führt später 
 
 > ⚠️ **Hinweis:**  <br>
 Bei Verwendung von `condition: any` mit mehreren `subrules` wird nur bis zur ersten Übereinstimmung geprüft.<br>
-Bitte beachtet hierzu den Absatz `condition` weiter oben<br>
+Bitte beachtet hierzu den Absatz `condition` weiter oben.<br>
 
 ```
 rule_002:
@@ -423,7 +458,8 @@ rule_002:
 ### Einfache Regel - Unterkategorie
 
 In der folgenden Regel werden durch Ein- bzw. Ausschlüsse `searchtyp:` `contains` `is` `is not` Übereinstimmungen zu untergeordneten Regeln geprüft.
-Hier steckt mit Sicherheit die größte Hürde und der meiste Aufwand. Umgehen lässt sich das leider nur durch viele spezielle auf den Einzelfall bezogene Regeln, siehe hierzu Vorwort und Spezielle Abfragen / Einzelfälle.
+Hier steckt mit Sicherheit die größte Hürde und der meiste Aufwand. Umgehen lässt sich das leider nur durch viele spezielle auf den Einzelfall bezogene Regeln, siehe hierzu [Vorwort](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#vorwort) und [Spezielle Abfragen](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#regex-regel---spezielle-abfragen) / [Einzelfälle](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#regex-regel---spezielle-einzelf%C3%A4lle)
+.
 ```
 rule_500:
     tagname: Mercedes
@@ -467,6 +503,7 @@ Man kann die Wortsuche auch mittels RegEx darstellen und ggf. sogar erweitern / 
  
 ### RegEx Regel - Allgemeine Abfragen
 
+💡 Update: 10.08.2023 <br>
 ```
 rule_700:
     tagname: §tagname_RegEx
@@ -474,7 +511,7 @@ rule_700:
     condition: all
     subrules:
     - searchstring: \S*(Konto)\S*
-      searchtyp: is
+      searchtyp: contains
       isRegEx: true
       source: content
       casesensitive: false
@@ -492,8 +529,9 @@ Gesucht wird variabler Kontoname ➜ Teilausdruck davor UND dahinter incl. "*Kon
 ```
  
 > ⚠️ **Hinweis:** Ob die Groß- und Kleinschreibung beachtet werden soll oder nicht, wird durch `casesensitive: true / false` definiert. Standard ist `false`, falls der Wert nicht gesetzt ist.<br>
-Bei der Hauptregel muss die InlineOption (?i) gesetzt werden, wenn man `casesensitive: false` haben möchte, und weggelassen werden, wenn man `casesensitive: true` braucht. Siehe hierzu InlineOptionen weiter unten.<br>
+Bei der Hauptregel muss die InlineOption (?i) gesetzt werden, wenn man `casesensitive: false` haben möchte, und weggelassen werden, wenn man `casesensitive: true` braucht. Siehe hierzu [InlineOptionen](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#inlineoptionen) weiter unten.<br>
  
+💡 Update: 10.08.2023 <br>
 ```
 rule_710:
     tagname: §tagname_RegEx
@@ -501,7 +539,7 @@ rule_710:
     condition: all
     subrules:
     - searchstring: \S*(Konto|Bescheid|Gebühr|usw)\S*
-      searchtyp: is
+      searchtyp: contains
       isRegEx: true
       source: content
       casesensitive: false
@@ -591,16 +629,18 @@ Gesucht wird Jahr nach ...Rechnung|Auszug|Übersicht|Bescheid...
 ➜ Zutreffend bei: Banken (bspw. Barclays, Hypo), Providern (bspw. Telekom, Freenet, Vodafone), Ämtern, Behörden (bspw. Finanzamt), Energieversorgern (bspw. E.on, Stadtwerken)
 
 
-💡 Update: 17.04.2023 <br>
+💡 Update: 10.08.2023 <br>
 ```
 rule_802:
     tagname: Rechnungsnummer_§tagname_RegEx
-    tagname_RegEx: (?i)(?|(((Rechnung\S{0,2})|(Beleg\S{0,2})|(Lieferschein\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?\K(\S*\s*?(\s*\d)+))+\b
+    tagname_RegEx: (?i)(?|(Rechnung\D*([N|n]um\S+|Nr[\.\-\:\;\/\|\ ]*)|(RE[\.\-\:\;\/\|\ ]*NR)\S*)\s+?\K(\S*[\.\-\:\;\/\|\ ]*\d)+)+\b
+    multilineregex: true
     condition: all
     subrules:
-    - searchstring: (?|(((Rechnung\S{0,2})|(Beleg\S{0,2})|(Lieferschein\S{0,2}))\s*(([N|n]um\S*|Nr[\.\-\:\;\/\|\s]{0,3})|(RE[\.\-\:\;\/\|\s]NR)\S*)*)\s+?\K(\S*\s*?(\s*\d)+))+\b
-      searchtyp: is
+    - searchstring: (?|(Rechnung\D*([N|n]um\S+|Nr[\.\-\:\;\/\|\ ]*)|(RE[\.\-\:\;\/\|\ ]*NR)\S*)\s+?\K(\S*[\.\-\:\;\/\|\ ]*\d)+)+\b
+      searchtyp: contains
       isRegEx: true
+      multilineregex: true
       source: content
       casesensitive: false
 ```
@@ -612,12 +652,11 @@ Gesucht wird 12345 nach ...Rechnungsnummer...
 ```
 (?i)           - InlineOption, setzt / erzwingt "Groß-/Kleinschreibung bei der Suche ignorieren"
 (..|..|..)     - Suchausdrücke
-[\.-:;]        - Zeichen, Klassenschreibweise
+[\.\...]       - Zeichen, Klassenschreibweise
 |              - alternativ Zeichen / String
 \S             - sucht alle Zeichen bis auf Leerzeichen
 *              - kein oder n-mal
-\S             - sucht nur Leerzeichen
-?              - kein oder n-mal
+?              - so wenige wie möglich
 .              - beliebiges Zeichen
 +              - ein oder n-mal
 \K             = Löschung bisherige Treffer
@@ -632,15 +671,13 @@ Suchreihenfolge stoppt hinter letzter Zahl an nächsten unbekannten Buchstaben /
 (Rechnungsnummer)   = Suchausdruck
 \D*                 = beliebiges Zeichen außer Zahl, keinmal oder beliebig oft vorhanden
 \S+                 = beliebiges Zeichen außer Leerzeichen, einmal oder beliebig oft vorhanden
-[\.\-\:\;\s]        = genau dieses Zeichen .-:; und Leerzeichen, Klassenschreibweise
+[\.\-\:\;\/\|\ ]    = genau dieses Zeichen .-:;/| und Leerzeichen, Klassenschreibweise
 \S*                 = beliebiges Zeichen außer Leerzeichen, keinmal oder beliebig oft vorhanden
 \s+?                = Leerzeichen einmal oder beliebig oft vorhanden, jedoch so wenige wie möglich
 \K                  = Löschung bisheriger Treffer
-\S*                 = beliebiges Zeichen außer Leerzeichen, keinmal oder beliebig oft vorhanden
 \s*?                = Leerzeichen egal ob vorhanden oder nicht, jedoch so wenige wie möglich
 \d+                 = Zahl ein oder n-mal
-\S*                 = beliebiges Zeichen außer Leerzeichen, keinmal oder beliebig oft vorhanden
-(..)+               = Wiederholung des Ausdrucks in der Klammer (\S*\s*?(\d+\S*)) ein oder n-mal
+(..)+               = Wiederholung des Ausdrucks in der Klammer, ein oder n-mal
 \b                  = Wortgrenze
 ```
 ➜ Zutreffend überall
@@ -756,22 +793,23 @@ Möchtet Ihr zur gleichen Formatierung die einstellige Variante darstellen, erfo
 Da spezielle Regeln zumeist Fälle erfassen sollen, die mit den zuvor genannten Regeln nicht identifiziert werden können, bleibt in diesen Fällen nur der Weg, sich ganz eindeutige Suchbegriffe heraus zu filtern.
 Letztlich sind diese Regeln nicht oder nur sehr selten für andere Suchen einsetzbar, sodass wir es hier bei einem vielleicht wieder verwertbaren Beispiel belassen wollen.
 
+💡 Update: 10.08.2023 <br>
 ```
 rule_901:
     tagname: Versicherungsnummer_§tagname_RegEx
-    tagname_RegEx: (?i)(\d{3}\/\d{6}-(U|X|Y|W)(-\d{2})?)
+    tagname_RegEx: (?i)(\d{3}\s*\/\s*\d{5,7}\s*\S*\s*(U|X|Y|V|W)(\s*\S*\s*\d{2})?)
     condition: all
     subrules:
-    - searchstring: (\d{3}\/\d{6}-(U|X|Y|W)(-\d{2})?)
+    - searchstring: (\d{3}\s*\/\s*\d{5,7}\s*\S*\s*(U|X|Y|V|W)(\s*\S*\s*\d{2})?)
       searchtyp: contains
       isRegEx: true
     - searchstring: www.HUK24.de
-      searchtyp: is
+      searchtyp: contains
       isRegEx: false
       source: content
       casesensitive: false
     - searchstring: HUK24
-      searchtyp: is
+      searchtyp: contains
       isRegEx: false
       source: content
       casesensitive: false
@@ -788,7 +826,7 @@ Gesucht wird 760/012345-Y-99
 
 Für alle die sich mit dem Thema weiter auseinandersetzen wollen, sei **[diese Seite empfohlen](https://learn.microsoft.com/de-de/dotnet/standard/base-types/regular-expression-language-quick-reference)**.
 
-Hier wird sehr verständlich das Thema erklärt, wobei auch hier die Beispiele oft zu abstrakt sind. Weiterhin ist immer zu beachten, dass nicht alle Variablen / Ausdrücke mit `grep -P` verfügbar sind und der Syntax manchmal nicht gleich ist, wie zuvor bereits erwähnt.
+Hier wird das Thema sehr verständlich erklärt, wobei auch hier die Beispiele oft zu abstrakt sind. Weiterhin ist immer zu beachten, dass nicht alle Variablen / Ausdrücke mit `grep -P` verfügbar sind und der Syntax manchmal nicht gleich ist, wie zuvor bereits erwähnt.
 
 
 ### Allgemeine Erklärungen zu RegEx
@@ -843,7 +881,7 @@ Die Ausgabe ist wie zu erwarten `12345678` bzw. `123456789123`<br>
 
 Verwenden wir nun aber unsere allgemeinen RegEX aus den Beispielen rule_802 und rule_803<br>
 `(?|(Kunden(\D*[N|n]um\S+|[\.\-\:\;\s]*Nr))\S*)\s+?\K(\S*\s*?(\d+\S*))+\b`<br>
-`(?|(Rechnung\D*([N|n]um\S+|Nr[\.\-\:\;\/\|\s]*)|(RE[\.\-\:\;\/\|\s]*NR)\S*)\s+?\K(\S*\s*?(\s*\d)+))+\b`<br>
+`(?i)(?|(Rechnung\D*([N|n]um\S+|Nr[\.\-\:\;\/\|\ ]*)|(RE[\.\-\:\;\/\|\ ]*NR)\S*)\s+?\K(\S*[\.\-\:\;\/\|\ ]*\d)+)+\b`<br>
 wird die gleiche und korrekte Ausgabe erzielt.<br>
 
 Man kann also sehen, dass bei richtigem Einsatz, allgemeine RegEx bzw. spezielle Abfragen die speziellen Einzelfall Regeln zumeist ersetzen können und unnötig machen.
@@ -926,10 +964,14 @@ Hier werden verschiedene Suchbegriffe direkt verwendet, um letztendlich in einer
 Dieser Absatz befasst sich mit der Suche der Absenderadresse. Die Verwendung einer solchen Regel ist äußerst flexibel einsetzbar.
 In unserem Fall wird zusätzlich die eigene Adresse, also um genau zu sein, der eigene Name mit abgefragt, um die eigene Adresse auszuschließen bzw. nicht zu erfassen.
 
-> ⚠️ **Hinweis:**  <br>
-Die Regel erreicht inzwischen eine recht hohe Trefferquoten. <br>
 
-<u>Hier erst einmal die Regel selbst:</u> 💡 Update: 17.04.2023 <br>
+💡 Update: 10.08.2023 <br>
+> ⚠️ **Hinweis:**  <br>
+Die Regel funktioniert seit neuestem Stand nicht mehr als MultilineRegEx auf der SYN mittels grep. Als normale RegEx hingegen schon. Damit ist sie aber nur auf die Suche der kompletten Adresse in einer Zeile begrenzt. Bitte beachten.<br>
+
+
+💡 Update: 17.04.2023 <br>
+<u>Hier erst einmal die Regel selbst:</u> 
 ```
 rule_951:
     tagname: §tagname_RegEx
@@ -1005,7 +1047,7 @@ Normalerweise ist per Programmvoreinstellung die `Abarbeitung` der `RegEx` von `
 In unserer RegEx aus diesem Beispiel handelt es sich allerdings um ein "Rückverfolgungskonstrukt", welches nicht linear abgearbeitet werden kann.<br>
 Dadurch können derarte Konstrukte, welche die Übereinstimmung quasi "rückwärts" und nicht linear prüfen können, meist sehr System lastig sein.<br>  
 > ⚠️ **Hinweis:**  <br>
-Hierzu sei auf den weiter unten folgenden Absätze zu `Quantifier` und `Performance` verwiesen. <br>
+Hierzu sei auf den weiter unten folgenden Absätze zu [Quantifier](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#quantifier) und [Performance](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#performance--einflussm%C3%B6glichkeiten) verwiesen. <br>
  
  
 ### Quantifier 
@@ -1023,7 +1065,7 @@ Durch ein zusätzliches ? hinter dem Quantifier wird bewirkt, dass die Engine so
 Verschachtelungen wie zB. (\d+)* erlauben es uns erst komplexe RegEx zu erstellen, erhöhen aber auch die Vergleiche der Engine bei der Suche nach Übereinstimmungen.
  
 > ⚠️ **Hinweis:**  <br>
-Hierzu sei auf die folgenden Absatz zu `Performance` verwiesen. <br>
+Hierzu sei auf die folgenden Absatz zu [Performance](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#performance--einflussm%C3%B6glichkeiten) verwiesen. <br>
  
  
 ### Performance / Einflussmöglichkeiten
@@ -1097,7 +1139,8 @@ Das Setzen der Option erfolgt mit `(?imnsx)`, das Deaktivieren mittels `(?-imnsx
 
 Dieser kleine Abriss ist natürlich nur ein Bruchteil dessen, was die Regulären Ausdrücke an Möglichkeiten bieten, und soll immer weiter erweitert werden.
 
-Bitte besucht deshalb auch die Foren Beiträge im [www.synology-forum.de](https://www.synology-forum.de/)  <br>
+Bitte besucht deshalb auch die Foren Beiträge im [www.synology-forum.de](https://www.synology-forum.de/) und unseren [![YouTube Kanal](https://www.struppix.com/564646646/syn_forum_signatur/Synology_Forum_Signatur_synOCR_YT_96_32.png)](https://www.youtube.com/channel/UCGvUyVaALmUbiKI28e4Zxpg)
+ Kanal <br>
 
 **[synOCR - GUI für OCRmyPDF](https://www.synology-forum.de/threads/synocr-gui-fuer-ocrmypdf.99647/unread)**  <br>
 **[synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke](https://www.synology-forum.de/threads/synocr-aufbau-einer-yaml-datei-verwendung-regulaerer-ausdruecke.126045/)** <br>
