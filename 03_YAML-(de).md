@@ -11,10 +11,6 @@ auto translate:
 [![pl](https://flagcdn.com/w20/pl.png)](http://translate.google.com/translate?js=n&sl=auto&tl=pl&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 [![ru](https://flagcdn.com/w20/ru.png)](http://translate.google.com/translate?js=n&sl=auto&tl=ru&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 
-Links: [![synOCR - GUI für OCRmyPDF ](https://www.struppix.com/564646646/syn_forum_signatur/synOCR_60_60.png)](https://www.synology-forum.de/threads/synocr-gui-fuer-ocrmypdf.99647/unread)
-[![synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke ](https://www.struppix.com/564646646/syn_forum_signatur/synOCR_YAML_RegEx_blue_120_32.png)](https://www.synology-forum.de/threads/synocr-aufbau-einer-yaml-datei-verwendung-regulaerer-ausdruecke.126045/)
-[![YouTube Kanal](https://www.struppix.com/564646646/syn_forum_signatur/Synology_Forum_Signatur_synOCR_YT_96_32.png)](https://www.youtube.com/channel/UCGvUyVaALmUbiKI28e4Zxpg)
-
 
 # synOCR - Aufbau einer YAML Datei - Verwendung Regulärer Ausdrücke
 
