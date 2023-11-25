@@ -19,6 +19,11 @@ auto translate:
 * gehört der User zu einer Domäne?
 * Browsercache leeren / Inkognitomodus testen / anderen Browser oder Gerät testen
    
+## ➡️ Wie führe ich ein Update durch?    
+* Lade dir die neuste Version von [HIER](https://github.com/geimist/synOCR/releases) herunter
+* installiere diese Datei über das Paketzentrum im DSM (Button: manuelle Installation)
+* (Alle Einstellungen bleiben bei einem Update erhalten)
+   
 ## ➡️ auf der Startseite bleibt die blaue Sanduhr und Dateien werden nicht abgearbeitet    
 * ist der Zeitplan aktiv?
 * finden sich Fehler in der Logdatei?
