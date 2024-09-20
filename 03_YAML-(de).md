@@ -58,7 +58,8 @@ Ist aber ein umfangreicherer Workflow abzubilden, so werden mit einer externen R
 
 Der schnellste Weg geht über den Button in der GUI. Dabei werden auch bereits 'einfache' Tags aus der GUI in das YAML Format konvertiert. Die Regeldatei wird über diesen automatischen Weg im angegebenen Inputordner erstellt. Man kann diese Datei aber auch an einen beliebigen andern Pfad speichern. Der absolute Pfad ist natürlich in der GUI zu hinterlegen.    
 Bestehende *einfache* Tags werden ebendort in einer Textdatei als Backup gesichert.    
-Die Regeldatei lässt sich in jedem Texteditor (Word ist *KEIN* Texteditor!) und dem [YAML-Editor](https://github.com/geimist/synOCR/wiki/03_YAML-(de)#der-yaml-editor) bearbeiten.    
+Die Regeldatei lässt sich in jedem Texteditor (Word ist *KEIN* Texteditor!) und dem [YAML-Editor](https://struppix.com/54862326454/96441310/index.html) bearbeiten.    
+
 💡 Tipp: verwende den DSM Texteditor aus dem Paketzentrum.
 
 <img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/button_rule_convert_1.png" width="500" />
@@ -327,7 +328,7 @@ rule_01:
 
 Eine weitere Lösung um seine YAML-Dateien zu erstellen und bearbeiten, ist der `YAML-Editor`. Dieser basiert derzeit auf Excel und bietet neben Im- und Export verschiedenste Kopier- und Verschiebefunktionen, die Fehlereinflüsse durch falsche Formatierungen im Vergleich zur Text basierten Arbeitsweise wie oben beschrieben, ausschließen. Weiterhin können Regeln deaktiviert werden. Es erfolgt eine automatische Nummerierung uvm. Die Bearbeitung unserer YAML-Datei wird damit wesentlich komfortabler und userfreundlicher.
 
-Die aktuellste Version des [YAML-Editor](https://raw.githubusercontent.com/geimist/synOCR/master//YAML-Editor/synOCR_YAML_Editor_Version_01_04_02_2023_08_04.zip).
+Die aktuellste Version des [YAML-Editor](https://struppix.com/54862326454/96441310/index.html).
 
 <img src="https://raw.githubusercontent.com/geimist/synOCR/master/wiki_resources/2023_08_10_synOCR_wiki_struppix_06.png" width="800" /><br>
 
