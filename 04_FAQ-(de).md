@@ -107,7 +107,7 @@ UPDATE config SET ocrcount='0' WHERE profile='<PROFILNAME>';"
    
 ## ➡️ PDF-Dateien werden von synOCR verarbeitet, obwohl der Scanner noch nicht alle Seiten eingescannt hat.    
 ### Ursache:   
-Besonders bei CANON Scanner ist das Verhalten zu beobachten, dass jede Seite einzeln auf die Netzwerkfreigabe des NAS gespeichert wird und für jede weitere Seite die bestehende PDF-Datei erneut geöffnet und geschlossen wird. Das triggert die Ordnerüberwachung Inotify (event: `close_write`) oder kann mit einem automatischen Zeitplan kollidieren.
+Besonders bei CANON und ScanSnap Scannern ist das Verhalten zu beobachten, dass jede Seite einzeln auf die Netzwerkfreigabe des NAS gespeichert wird und für jede weitere Seite die bestehende PDF-Datei erneut geöffnet und geschlossen wird. Das triggert die Ordnerüberwachung Inotify (event: `close_write`) oder kann mit einem automatischen Zeitplan kollidieren.
 ### Workaround:   
 Hier hilft nur die Verwendung eines temporären Quellordners (Zielordner des Scanners) und ein kleines Skript, welches alle Dateien erst dann in den synOCR Quellordner verschiebt, wenn sie ein gewisses Alter haben (wenige Minuten).  
 Hier ein Beispiel:   
@@ -117,3 +117,5 @@ find "/volume1/documents/tmp_input" -maxdepth 1 -iname "*.pdf" -mmin +1 -type f 
 
 `-mmin +1` ist das Filterkriterium dafür, dass die Datei mindestens eine Minute alt sein muss.  
 Diesen Einzeiler kann man (mit angepassten Pfaden) z.B. jede Minute im Aufgabenplaner laufen lassen.
+
+Bei einem ScanSnap Scanner hilft möglicherweise die [Anpassung einer Einstellung](https://www.synology-forum.de/threads/synocr-gui-fuer-ocrmypdf.99647/post-1197728).
