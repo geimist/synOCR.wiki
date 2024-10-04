@@ -117,5 +117,3 @@ find "/volume1/documents/tmp_input" -maxdepth 1 -iname "*.pdf" -mmin +1 -type f 
 
 `-mmin +1` ist das Filterkriterium dafür, dass die Datei mindestens eine Minute alt sein muss.  
 Diesen Einzeiler kann man (mit angepassten Pfaden) z.B. jede Minute im Aufgabenplaner laufen lassen.
-
-💡 Bei einem ScanSnap Scanner hilft möglicherweise die [Anpassung einer Einstellung](https://www.synology-forum.de/threads/synocr-gui-fuer-ocrmypdf.99647/post-1197728).
