@@ -124,6 +124,6 @@ Teilweise erkennt OCR nicht die ursprüngliche Anzahl der Leerzeichen, oder sie 
 
 ### Abhilfe:   
 Hier hilft die Verwendung der Funktion `Leerzeichen bereinigte Suche` (synOCR GUI ➜ Konfiguration ➜ OCR Optionen und Umbenennung). 
-Bei aktivierter Leerzeichenbereinigung, werden multible Leerzeichen auf eins reduziert. Gerade bei RegEx-Suchen kann es hilfreich sein, wenn die genaue Anzahl definiert ist.
+Bei aktivierter Leerzeichenbereinigung werden multiple Leerzeichen auf eins reduziert. Gerade bei RegEx-Suchen kann es hilfreich sein, wenn die genaue Anzahl definiert ist.
 
 Die Einstellung wirkt sich auf alle Suchvorgänge im Dokument aus (Datum, Tags, …). Das Originaldokument wird dabei nicht verändert, sondern lediglich der temporäre Textauszug.
