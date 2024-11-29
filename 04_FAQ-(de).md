@@ -19,10 +19,16 @@ auto translate:
 * gehört der User zu einer Domäne?
 * Browsercache leeren / Inkognitomodus testen / anderen Browser oder Gerät testen
    
+-----
+
+   
 ## ➡️ Wie führe ich ein Update durch?    
 * lade dir die neuste Version von [HIER](https://github.com/geimist/synOCR/releases) herunter
 * installiere diese Datei über das Paketzentrum im DSM (Button: manuelle Installation)
 * (alle Einstellungen bleiben bei einem Update erhalten)
+   
+-----
+
    
 ## ➡️ auf der Startseite bleibt die blaue Sanduhr und Dateien werden nicht abgearbeitet    
 * ist der Zeitplan aktiv?
@@ -30,10 +36,16 @@ auto translate:
 * ist das Quelldokument verschlüsselt? es kann dann nicht verarbeitet werden …
     * das gilt auch bei der "Eigentümerverschlüsselung" von PDF-Dokumenten, d.h. man kann das Dokument betrachten, aber nicht ändern (ist oft bei Kontoauszügen so)
    
+-----
+
+   
 ## ➡️ auf der Startseite ist ein grüner Haken und Dateien werden nicht abgearbeitet    
 * ist das gewünschte Profil aktiviert?
 * ist der Pfad des Eingangsordners korrekt?
 * Stimmt die Einstellung des Suchpräfix / -suffix mit den Quelldateien überein?
+   
+-----
+
    
 ## ➡️ wie kann ich meine Konfiguration sichern und wiederherstellen?    
 * wähle in HyperBackup auch das Paket synOCR aus
@@ -42,13 +54,22 @@ auto translate:
     * Wiederherstellung muss über die Kommandozeile erfolgen   
     Zielpfad: `/usr/syno/synoman/webman/3rdparty/synOCR/etc/synOCR.sqlite`   
    
+-----
+
+   
 ## ➡️ wie kann ich eine bestehende Ordnerstruktur übernehmen?    
 Derzeit kann synOCR den Quellordner nicht rekursiv abarbeiten. Es gibt aber ein [HILFSSKRIPT](https://github.com/geimist/synOCR/blob/master/recursive_inputdir_workflow.sh), welches dich beim einmaligen rekursiven Abarbeiten (OCRen) des Quellverzeichnises unterstützt und die bisheriger Ordnerstruktur wiederherstellt / beibehält. 
+   
+-----
+
    
 ## ➡️ können auch Bilder im Quellverzeichnis verarbeitet werden?    
 ~~Derzeit kann synOCR nur PDF-Dokumente im Quellordner verarbeiten.~~   
 Ab Version 1.3.0 können auch Bilder konvertiert werden. Der entsprechende Schalter ist in der GUI zu finden.    
     
+-----
+
+   
 ### Workarround < v1.3.0:   
 Es reicht ggf. schon, die Dateiendung der Bilder nach `.pdf` zu ändern. Das ließe sich auch mit einem kleinen Skript, welches vor dem synOCR-Aufruf läuft, automatisieren:   
 ``` for file in /volume1/input/*.jpg; do mv "${file}" "${file%%.jpg}.pdf"; done ```
@@ -59,12 +80,21 @@ Wichtig:
 * bei einem Pfad mit Leerzeichen, muss dieser in Anführungszeichen gesetzt werden, aber nicht das Sternchen
 
    
+-----
+
+   
 ## ➡️ bekommt man im Dateinamen das Rautezeichen vor dem Tag weg?    
 Dieses Zeichen wird in der GUI des entsprechenden Profils über das Feld `Tags im Dateinamen kennzeichnen` (Bereich `OCR Optionen und Umbenennung`) definiert und kann dort angepasst werden. Das Rautezeichen ist die Voreinstellung.
+   
+-----
+
    
 ## ➡️ es gibt ein Berechtigungsproblem mit dem Zielordner    
 * wurde der Zeitplan im DSM-Aufgabenplaner mit ausgewähltem User `root` erstellt?
 * unter DSM7 müssen dem Zielordner ggf. noch die Rechte für den User `synOCR` zugewiesen werden.
+   
+-----
+
    
 ## ➡️ PDF-Dateien lassen sich nicht durchsuchen    
 Sofern das PDF-Dokument erfolgreich bearbeitet wurde (keine Fehler im Log), ist es wahrscheinlich ein Indizierungsproblem.   
@@ -75,9 +105,15 @@ Wenn das Problem in Synology Drive / DSM auftritt:
 * Ggf. hilft eine manuelle Aktualisierung oder Neuindizierung
 * Liegt das Problem bei einer Zahl, so prüfe die Einstellung in Universal Search: "Überspringen Sie numerische Zeichen bei der Indexierung von Dateiinhalten"
    
+-----
+
+   
 ## ➡️ Regel-definierte Zielordner werden nicht genutzt   
 Obwohl Regeln erfüllt werden, wird das entsprechende Dokument nicht in den definierten Zielordner verschoben.   
 **Abhilfe:** Bitte überprüfe in der GUI, ob die Option *"verwende Regel-definierte Ordner"* ausgewählt ist.
+   
+-----
+
    
 ## ➡️ was bedeuten diese Fehlermeldungen im Log?    
    
@@ -91,6 +127,9 @@ Obwohl Regeln erfüllt werden, wird das entsprechende Dokument nicht in den defi
     * synOCR läuft über das automatisch gestartete Monitoring
     * im DSM Aufgabenplaner ist die Aufgabe nicht dem User `root` zugewiesen
     * synOCR läuft im vDSM
+   
+-----
+
    
 ## ➡️ wie kann ich den Dateizähler zurücksetzen?    
 
@@ -117,6 +156,9 @@ find "/volume1/documents/tmp_input" -maxdepth 1 -iname "*.pdf" -mmin +1 -type f 
 
 `-mmin +1` ist das Filterkriterium dafür, dass die Datei mindestens eine Minute alt sein muss.  
 Diesen Einzeiler kann man (mit angepassten Pfaden) z.B. jede Minute im Aufgabenplaner laufen lassen.
+   
+-----
+
    
 ## ➡️ Regeln mit Suchbegriffen aus mehreren Wörtern werden nicht erfüllt, obwohl die Wortfolge im Dokument vorhanden ist.    
 ### Ursache:   
