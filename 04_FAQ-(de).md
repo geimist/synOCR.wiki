@@ -67,9 +67,6 @@ Derzeit kann synOCR den Quellordner nicht rekursiv abarbeiten. Es gibt aber ein 
 ~~Derzeit kann synOCR nur PDF-Dokumente im Quellordner verarbeiten.~~   
 Ab Version 1.3.0 können auch Bilder konvertiert werden. Der entsprechende Schalter ist in der GUI zu finden.    
     
------
-
-   
 ### Workarround < v1.3.0:   
 Es reicht ggf. schon, die Dateiendung der Bilder nach `.pdf` zu ändern. Das ließe sich auch mit einem kleinen Skript, welches vor dem synOCR-Aufruf läuft, automatisieren:   
 ``` for file in /volume1/input/*.jpg; do mv "${file}" "${file%%.jpg}.pdf"; done ```
