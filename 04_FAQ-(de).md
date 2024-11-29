@@ -117,3 +117,12 @@ find "/volume1/documents/tmp_input" -maxdepth 1 -iname "*.pdf" -mmin +1 -type f 
 
 `-mmin +1` ist das Filterkriterium dafür, dass die Datei mindestens eine Minute alt sein muss.  
 Diesen Einzeiler kann man (mit angepassten Pfaden) z.B. jede Minute im Aufgabenplaner laufen lassen.
+   
+## ➡️ Regeln mit Suchbegriffen aus mehreren Wörtern werden nicht erfüllt, obwohl die Wortfolge im Dokument vorhanden ist.    
+### Ursache:   
+Nich immer erkennt OCR die genaue Anzahl an Leerzeichen. Wenn man z.B. nach `Max Mustermann` (mit einem Leerzeichen sucht), aber das OCR den Zwischenraum als mehrere Leerzeichen interpretiert, wird die genaue Wortfolge nicht gefunden. 
+### Abhilfe:   
+Hier hilft die Verwendung der Funktion `Leerzeichen bereinigte Suche` (synOCR GUI ➜ Konfiguration ➜ OCR Optionen und Umbenennung). 
+Bei aktivierter Leerzeichenbereinigung, werden multible Leerzeichen auf eins reduziert. Teilweise erkennt OCR nicht die ursprüngliche Anzahl der Leerzeichen, oder sie ist nicht immer gleich. Gerade bei RegEx-Suchen kann es hilfreich sein, wenn die genaue Anzahl definiert ist.
+
+Die Einstellung wirkt sich auf alle Suchvorgänge im Dokument aus (Datum, Tags, …). Das Originaldokument wird dabei nicht verändert, sondern lediglich der temporäre Textauszug.
