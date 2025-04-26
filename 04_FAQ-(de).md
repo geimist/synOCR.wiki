@@ -22,8 +22,8 @@ Dafür muss lediglich das Paket `Inotify-Tools` installiert werden. Sobald diese
 
     | Aktion | Befehl |
     |:------|:-------|
-    | Start | `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh start` |
-    | Stop  | `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh stop`  |
+    | starten | `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh start` |
+    | beenden  | `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh stop`  |
 
 * Das Paket `Inotify-Tools` findest du [HIER](https://synocommunity.com/package/inotify-tools)
 * Empfehlenswert ist das Einbinden von Synocommunity in das DSM-Paketzentrum ([Beschreibung](https://synocommunity.com/#easy-install)). Damit kann man Inotify-Tools direkt über das Paketzentrum installieren und Updates werden darüber bereitgestellt.
