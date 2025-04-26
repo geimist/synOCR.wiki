@@ -14,6 +14,23 @@ auto translate:
 -----
 
    
+## ➡️ Wie richte ich die Ordnerüberwachung mit Inotify ein?    
+Dafür muss lediglich das Paket `Inotify-Tools` installiert werden. Sobald diese Voraussetzung erfüllt ist, startet die Ordnerüberwachung beim synOCR-Paketstart automatisch. Entsprechende Button zur Steuerung werden in der synOCR-GUI dann ebenfalls angezeigt.
+
+* Bitte achte darauf, dass synOCR nicht mehr über den Aufgabenplaner vom User `root` aufgerufen wird. Das ist nicht schlimm, verhindert aber die Steuerung der Ordnerüberwachung über die GUI.
+* Bei Bedarf ist auch eine Steuerung über die Kommandozeile möglich (aber allgemein nicht nötig):
+
+    | Aktion | Befehl |
+    |:------|:-------|
+    | Start | `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh start` |
+    | Stop  | `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh stop`  |
+
+* Das Paket `Inotify-Tools` findest du [HIER](https://synocommunity.com/package/inotify-tools)
+* Empfehlenswert ist das Einbinden von Synocommunity in das DSM-Paketzentrum ([Beschreibung](https://synocommunity.com/#easy-install)). Damit kann man Inotify-Tools direkt über das Paketzentrum installieren und Updates werden darüber bereitgestellt.
+
+-----
+
+   
 ## ➡️ synOCR lässt sich nicht starten (*"Die gewünschte Seite kann nicht angezeigt werden"*)    
 * Greifst du über den Reverseproxy auf den DSM zu?
 * gehört der User zu einer Domäne?
