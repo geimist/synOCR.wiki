@@ -52,6 +52,15 @@ Dafür muss lediglich das Paket `Inotify-Tools` installiert werden. Sobald diese
 * finden sich Fehler in der Logdatei?
 * ist das Quelldokument verschlüsselt? es kann dann nicht verarbeitet werden …
     * das gilt auch bei der "Eigentümerverschlüsselung" von PDF-Dokumenten, d.h. man kann das Dokument betrachten, aber nicht ändern (ist oft bei Kontoauszügen so)
+
+-----
+
+   
+## ➡️ Warum erhalte ich die Fehlermeldung *"Container synOCR in Container Manager wurde unerwartet beendet."*?    
+* Hierbei handelt es sich um einen Bug des Container Managers ab Version 24.x. und nicht um eine tatsächliche Fehlfunktion. 
+* Diese Meldung kann getrost ignoriert werden, sofern die Dokumente wie gewünscht abgearbeitet werden.
+* Der Synology-Support ist darüber informiert und hat angekündigt, dieses Verhalten in einer zukünftigen Version zu beheben (Supportticket #3794980)
+
    
 -----
 
