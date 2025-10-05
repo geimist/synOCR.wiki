@@ -154,6 +154,19 @@ Obwohl Regeln erfüllt werden, wird das entsprechende Dokument nicht in den defi
 -----
 
    
+## ➡️ meine gewünschte OCR-Sprache wird nicht unterstützt    
+   
+*  Im Log erhalte ich die Meldung: `OCRmyPDF-LOG: OCR engine does not have language data for the following requested languages:  <LANGCODE> Please install the appropriate language data for your OCR engine.`   
+
+synOCR ist nur eine GUI für den Docker-Container OCRmyPDF und hat selbst keinen Einfluss auf die OCR-Sprachen.
+Es gibt ein Image mit allen möglichen Tesseract-Sprachen: [OCRmyPDF-polyglot](https://hub.docker.com/r/geimist/ocrmypdf-polyglot/tags?page=1&ordering=last_updated)
+
+Lade dieses Image und wähle es anschließend in deinem synOCR-Profil aus.
+
+   
+-----
+
+   
 ## ➡️ wie kann ich den Dateizähler zurücksetzen?    
 
 Der nachstehende Befehl setzt den Seitenzähler und Dateizähler zurück (global und für das Profil mit dem Namen \<PROFILNAME\>).
