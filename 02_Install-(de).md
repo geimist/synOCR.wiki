@@ -47,7 +47,7 @@ B: über das [synology-forum.de](https://www.synology-forum.de/resources/synocr.
 **Registerkarte "Allgemein":**
 * Benutzer root
 * ein beliebiger Name unter Vorgang
-* Haken bei aktiviert
+* Haken bei aktiviert (sofern du die Ordnerüberwachung _nicht_ nutzt)
 
 **Registerkarte "Zeitplan":**
 * hier gewünschtes Intervall (z.B. stündlich)
