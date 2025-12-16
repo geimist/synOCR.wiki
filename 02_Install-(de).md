@@ -34,7 +34,7 @@ B: über das [synology-forum.de](https://www.synology-forum.de/resources/synocr.
 [❗️derzeit steht keine aktuelle Version auf cphup.net zur Verfügung❗️]
 
 ### Installation   
-1. **sicherstellen, dass das Paket Docker installiert ist**   
+1. **sicherstellen, dass das Paket Docker / Container Manager installiert ist**   
 (OCRmyPDF wird automatisch von synOCR geladen und konfiguriert)
 2. **synOCR laden und im Paketzentrum installieren**   
 3. **Zeitplan im DSM Aufgabenplaner erstellen**   
