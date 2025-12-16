@@ -13,7 +13,7 @@ auto translate:
 
 -----
 ## Schnellstart
-1. sicherstellen, dass Docker installiert ist   
+1. sicherstellen, dass Docker / Container Manager installiert ist   
 (Docker und OCRmyPDF müssen nicht konfiguriert werden / OCRmyPDF wird automatisch von synOCR geladen)
 2. synOCR laden uns installieren
 3. synOCR starten und Profil konfigurieren
