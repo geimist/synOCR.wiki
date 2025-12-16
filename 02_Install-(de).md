@@ -24,9 +24,10 @@ auto translate:
 ## detailierte Installationsbeschreibung
 ### Downlaod   
 
-Es gibt zwei Möglichkeiten, synOCR zu laden.   
-A: von der [Entwicklerseite](https://geimist.eu/synOCR/)    
-~~B: über den [Community Package Hub](https://www.cphub.net/?p=synocr)~~ (derzeit nicht erreichbar / currently down)   
+Es gibt drei Möglichkeiten, synOCR zu laden.   
+A: von der [Entwicklerseite](https://geimist.eu/synOCR/)  
+B: über das [synology-forum.de](https://www.synology-forum.de/resources/synocr.12/)  
+~~C: über den [Community Package Hub](https://www.cphub.net/?p=synocr)~~ (derzeit nicht erreichbar / currently down)   
 
 ~~Idealerweise sollte das Community Package Hub in das Paketzentrum eingebunden werden. So ist sichergestellt, dass man immer über die aktuellest Version informiert wird. Mehr dazu [HIER](https://www.cphub.net/?id=5#tutorial)~~    
    
@@ -50,14 +51,13 @@ A: von der [Entwicklerseite](https://geimist.eu/synOCR/)
 
 **Registerkarte "Zeitplan":**
 * hier gewünschtes Intervall (z.B. stündlich)
-* ab [Version 1.3.0](https://geimist.eu/synOCR/) steht eine automatische Ordnerüberwachung zur Verfügung
+💡 alternativ zu einem regelmäßigen Zeitplan:
+* ab [Version 1.3.0](https://geimist.eu/synOCR/) steht eine automatische Ordnerüberwachung zur Verfügung. In dem Fall ist das Skript nur einmalig aufzurufen. Ein aktiver Zeitplan sollte denn nicht konfiguriert sein, da die Ordnerüberwachung mit dem Paket gestartet wird. (Die Ordnerüberwachung setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus.)   
 
 **Registerkarte "Aufgabeneinstellung":**
 * hier den nachstehenden Pfad hineinkopieren:   
 `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh`   
-* für die automatische Ordnerüberwachung (ab [Version 1.3.0](https://geimist.eu/synOCR/)) muss zusätzlich der Parameter `start` hinzugefügt werden.   
-(diese Funktion setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus)    
-`/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh start`   
+* führe die Aufgabe einmalig aus (auch wenn du die Ordnerüberwachung nutzt) um die nötigen Berechtigungen im DSM zu erstellen   
 
 4. **öffne synOCR und passe das Profil deinen Wünschen an**   
 * um Pfade (z.B. für den Quellordner oder Zielordner) herauszufinden, lohnt es sich, die Ordner mit der FileStation herauszusuchen und sich über die Eigenschaften den Pfad zu kopieren. Das minimiert Fehler bei der Pfadangabe.
