@@ -24,14 +24,20 @@ auto translate:
 ## detailierte Installationsbeschreibung
 ### Downlaod   
 
-Es gibt drei Möglichkeiten, synOCR zu laden.   
+Es gibt mehrere Möglichkeiten, synOCR zu laden.   
 A: von der [Entwicklerseite](https://geimist.eu/synOCR/)  
-B: über das [synology-forum.de](https://www.synology-forum.de/resources/synocr.12/)  
-~~C: über den [Community Package Hub](https://www.cphub.net/?p=synocr)~~ (derzeit nicht erreichbar / currently down)   
+B: von der [GitHub](https://github.com/geimist/synOCR/releases)  
+C: über das [synology-forum.de](https://www.synology-forum.de/resources/synocr.12/)  
+D: über die [Paktequelle von 007daver](https://spkrepo.007daver.workers.dev)  
+💡 Idealerweise sollte die Paktequelle von 007daver in das Paketzentrum eingebunden werden (`https://spkrepo.007daver.workers.dev/
+`).   
+So ist sichergestellt, dass man immer über die aktuelleste Version informiert wird.   
 
-~~Idealerweise sollte das Community Package Hub in das Paketzentrum eingebunden werden. So ist sichergestellt, dass man immer über die aktuellest Version informiert wird. Mehr dazu [HIER](https://www.cphub.net/?id=5#tutorial)~~    
-   
-[❗️derzeit steht keine aktuelle Version auf cphup.net zur Verfügung❗️]
+<img src="https://github.com/geimist/synOCR/raw/master/wiki_resources/spkrepo.007daver.workers.dev.png" width="800" />
+
+~~E: über den [Community Package Hub](https://www.cphub.net/?p=synocr)~~ (derzeit nicht erreichbar / currently down)      
+[❗️derzeit steht keine aktuelle Version auf cphup.net zur Verfügung❗️]     
+
 
 ### Installation   
 1. **sicherstellen, dass das Paket Docker / Container Manager installiert ist**   
