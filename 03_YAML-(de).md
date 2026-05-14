@@ -174,8 +174,9 @@ rule_07:
 rule_01:
     tagname: I_am_a_tag
     tagname_RegEx: "HUK[[:digit:]]{2}"
+    dirname_RegEx: "HUK[[:digit:]]{2}"
     multilineregex: true    
-    targetfolder: 
+    targetfolder: §dirname_RegEx
     postscript:
     apprise_call:
     apprise_attachment:
@@ -222,7 +223,12 @@ rule_01:
 &nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `tagname_RegEx: RegEx` (ein Leerzeichen zwischen Doppelpunkt & VALUE)    
 &nbsp;&nbsp;&nbsp;&nbsp;• VALUE wird als Tag verwendet, wenn die Regel erfüllt ist    
 &nbsp;&nbsp;&nbsp;&nbsp;• wird VALUE nicht gefunden, dient tagname als fallback    
-&nbsp;&nbsp;&nbsp;&nbsp;• nur ein Schlüsselwort / Kriterium pro Regel (>`tagname_RegEx:`<)       
+&nbsp;&nbsp;&nbsp;&nbsp;• nur ein Schlüsselwort / Kriterium pro Regel (>`tagname_RegEx:`<)        
+
+&nbsp;➜ `dirname_RegEx:`    
+&nbsp;&nbsp;&nbsp;&nbsp;• optional / die Variable §dirname_RegEx kann frei für `targetfolder:` verwendet werden  
+&nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `dirname_RegEx: RegEx` (ein Leerzeichen zwischen Doppelpunkt & VALUE) 
+&nbsp;&nbsp;&nbsp;&nbsp;• nur ein Schlüsselwort / Kriterium pro Regel (>`dirname_RegEx:`<)     
 
 &nbsp;➜ `multilineregex:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• optional     
