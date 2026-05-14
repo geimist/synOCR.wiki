@@ -172,7 +172,7 @@ rule_07:
 # synOCR_YAMLRULEFILE
 
 rule_01:
-    tagname: I_am_a_tag
+    tagname: I_am_a_tag $tagname_RegEx
     tagname_RegEx: "HUK[[:digit:]]{2}"
     dirname_RegEx: "HUK[[:digit:]]{2}"
     multilineregex: true    
