@@ -227,7 +227,7 @@ rule_01:
 
 &nbsp;➜ `dirname_RegEx:`    
 &nbsp;&nbsp;&nbsp;&nbsp;• optional / die Variable §dirname_RegEx kann frei für `targetfolder:` verwendet werden  
-&nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `dirname_RegEx: RegEx` (ein Leerzeichen zwischen Doppelpunkt & VALUE) 
+&nbsp;&nbsp;&nbsp;&nbsp;• Syntax: `dirname_RegEx: RegEx` (ein Leerzeichen zwischen Doppelpunkt & VALUE)   
 &nbsp;&nbsp;&nbsp;&nbsp;• nur ein Schlüsselwort / Kriterium pro Regel (>`dirname_RegEx:`<)     
 
 &nbsp;➜ `multilineregex:`    
