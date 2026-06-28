@@ -44,6 +44,8 @@ Dafür muss lediglich das Paket `Inotify-Tools` installiert werden. Sobald diese
 * installiere diese Datei über das Paketzentrum im DSM (Button: manuelle Installation)
 * (alle Einstellungen bleiben bei einem Update erhalten)
    
+* 💡 Idealerweise sollte die Paktequelle von 007daver in das DSM Paketzentrum eingebunden werden (https://spkrepo.007daver.workers.dev/ ). Damit erhälst du automatisch immer die neusten Updates von Github.
+   
 -----
 
    
