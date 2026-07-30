@@ -63,8 +63,6 @@ Dafür muss lediglich das Paket `Inotify-Tools` installiert werden. Sobald diese
 * Diese Meldung kann getrost ignoriert werden, sofern die Dokumente wie gewünscht abgearbeitet werden.
 * Der Synology-Support ist darüber informiert und hat angekündigt, dieses Verhalten in einer zukünftigen Version zu beheben (Supportticket #3794980)
    
-💡 **Augenscheinlich wurde dieser Fehler mit DSM 7.4 behoben.**
-
    
 -----
 
