@@ -17,7 +17,7 @@ auto translate:
 (Docker und OCRmyPDF müssen nicht konfiguriert werden / OCRmyPDF wird automatisch von synOCR geladen)
 2. synOCR laden uns installieren
 3. synOCR starten und Profil konfigurieren
-4. Zeitplan im DSM-Aufgabenplaner konfigurieren (unter DSM7 mindestens 1x ausführen, damit die Rechte angepasst werden)
+4. Die automatische Ordnerüberwachung setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus
 
 <br>    
 
@@ -58,12 +58,11 @@ So ist sichergestellt, dass man immer über die aktuelleste Version informiert w
 **Registerkarte "Zeitplan":**
 * hier gewünschtes Intervall (z.B. stündlich)
 💡 alternativ zu einem regelmäßigen Zeitplan:
-* ab [Version 1.3.0](https://geimist.eu/synOCR/) steht eine automatische Ordnerüberwachung zur Verfügung. In dem Fall ist das Skript nur einmalig aufzurufen. Ein aktiver Zeitplan sollte denn nicht konfiguriert sein, da die Ordnerüberwachung mit dem Paket gestartet wird. (Die Ordnerüberwachung setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus.)   
+* ab [Version 1.3.0](https://geimist.eu/synOCR/) steht eine automatische Ordnerüberwachung zur Verfügung. Ein aktiver Zeitplan sollte dann nicht konfiguriert sein, da die Ordnerüberwachung mit dem Paket gestartet wird. (Die Ordnerüberwachung setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus.)   
 
 **Registerkarte "Aufgabeneinstellung":**
 * hier den nachstehenden Pfad hineinkopieren:   
 `/usr/syno/synoman/webman/3rdparty/synOCR/synOCR-start.sh`   
-* führe die Aufgabe einmalig aus (auch wenn du die Ordnerüberwachung nutzt) um die nötigen Berechtigungen im DSM zu erstellen   
 
 4. **öffne synOCR und passe das Profil deinen Wünschen an**   
 * um Pfade (z.B. für den Quellordner oder Zielordner) herauszufinden, lohnt es sich, die Ordner mit der FileStation herauszusuchen und sich über die Eigenschaften den Pfad zu kopieren. Das minimiert Fehler bei der Pfadangabe.
