@@ -17,7 +17,6 @@ auto translate:
 (Docker und OCRmyPDF müssen nicht konfiguriert werden / OCRmyPDF wird automatisch von synOCR geladen)
 2. synOCR laden uns installieren
 3. synOCR starten und Profil konfigurieren
-4. Die automatische Ordnerüberwachung setzt die installierten [inotify-tools](https://synocommunity.com/package/inotify-tools) voraus
 
 <br>    
 
@@ -43,7 +42,7 @@ So ist sichergestellt, dass man immer über die aktuelleste Version informiert w
 1. **sicherstellen, dass das Paket Docker / Container Manager installiert ist**   
 (OCRmyPDF wird automatisch von synOCR geladen und konfiguriert)
 2. **synOCR laden und im Paketzentrum installieren**   
-3. **Zeitplan im DSM Aufgabenplaner erstellen**   
+3. **Zeitplan im DSM Aufgabenplaner erstellen** [⚠️ Punkt 3 ist nur in DSM 6 / synOCR <= v2.1.0 nötig]   
 * öffne dazu im DSM die Systemsteuerung
 * Aufgabenplaner
 * Schaltfläche `Erstellen`
