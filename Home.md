@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Die aktuelle Anleitung findest du auf der [synOCR-Seite](https://geimist.github.io/synOCR/).** Dieses Wiki wird nicht mehr aktualisiert.
+>
+> Regeln legst du seit Version 2.0 direkt in der Oberfläche an. Der manuelle Weg über eine YAML-Datei ist dafür nicht mehr nötig: [Regeln im Regeleditor](https://geimist.github.io/synOCR/rules/)
+>
+> 🇬🇧 The current guide is on the [synOCR website](https://geimist.github.io/synOCR/en/).
+
 auto translate: 
 [![de](https://flagcdn.com/w20/de.png)](https://github.com/geimist/synOCR/wiki/01_Home-(de))
 [![cz](https://flagcdn.com/w20/cz.png)](http://translate.google.com/translate?js=n&sl=auto&tl=cs&u=https://github.com/geimist/synOCR/wiki/01_Home-(de))
@@ -15,7 +22,7 @@ auto translate:
 
 # Willkommen im synOCR Wiki 
 * [Installation](https://github.com/geimist/synOCR/wiki/02_Install-(de))
-* [erweiterte Regeln mit einer YAML-Datei](https://github.com/geimist/synOCR/wiki/03_YAML-(de))
+* [erweiterte Regeln mit einer YAML-Datei](https://github.com/geimist/synOCR/wiki/03_YAML-(de)) (abgelöst durch den Regeleditor)
 * [FAQ](https://github.com/geimist/synOCR/wiki/04_FAQ-(de))
 * [Hier geht's zum Youtube Dokukanal von synOCR](https://www.youtube.com/channel/UCGvUyVaALmUbiKI28e4Zxpg)
 

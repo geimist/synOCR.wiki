@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Diese Seite wird nicht mehr aktualisiert.** Die aktuellen Antworten findest du hier: [Häufige Fragen](https://geimist.github.io/synOCR/help/faq)
+>
+> 🇬🇧 Current answers: [FAQ](https://geimist.github.io/synOCR/en/help/faq)
+
 auto translate: 
 [![de](https://flagcdn.com/w20/de.png)](https://github.com/geimist/synOCR/wiki/04_FAQ-(de))
 [![cz](https://flagcdn.com/w20/cz.png)](http://translate.google.com/translate?js=n&sl=auto&tl=cs&u=https://github.com/geimist/synOCR/wiki/04_FAQ-(de))

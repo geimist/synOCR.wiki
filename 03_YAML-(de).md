@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Der manuelle Weg über eine YAML-Datei wurde durch den Regeleditor in der Oberfläche abgelöst.** Seit Version 2.0 legst du Regeln direkt in synOCR an, ohne YAML zu schreiben: [Regeln im Regeleditor](https://geimist.github.io/synOCR/rules/)
+>
+> Vorhandene YAML-Dateien funktionieren weiterhin und lassen sich in den Regeleditor importieren.
+>
+> Diese Wiki-Seite wird nicht mehr aktualisiert. Aktuelle Fassung: [YAML-Referenz](https://geimist.github.io/synOCR/reference/yaml) und [RegEx-Grundlagen](https://geimist.github.io/synOCR/reference/regex)
+>
+> 🇬🇧 Writing YAML by hand has been replaced by the rule editor: [Rules](https://geimist.github.io/synOCR/en/rules/)
+
 auto translate: 
 [![de](https://flagcdn.com/w20/de.png)](https://github.com/geimist/synOCR/wiki/03_YAML-(de))
 [![cz](https://flagcdn.com/w20/cz.png)](http://translate.google.com/translate?js=n&sl=auto&tl=cs&u=https://github.com/geimist/synOCR/wiki/03_YAML-(de))

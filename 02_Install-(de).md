@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Diese Seite wird nicht mehr aktualisiert.** Die aktuelle Anleitung findest du hier: [Installation](https://geimist.github.io/synOCR/guide/installation)
+>
+> 🇬🇧 Current guide: [Installation](https://geimist.github.io/synOCR/en/guide/installation)
+
 auto translate: 
 [![de](https://flagcdn.com/w20/de.png)](https://github.com/geimist/synOCR/wiki/02_Install-(de))
 [![cz](https://flagcdn.com/w20/cz.png)](http://translate.google.com/translate?js=n&sl=auto&tl=cs&u=https://github.com/geimist/synOCR/wiki/02_Install-(de))
